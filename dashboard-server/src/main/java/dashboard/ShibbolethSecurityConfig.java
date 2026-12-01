@@ -84,7 +84,7 @@ public class ShibbolethSecurityConfig {
     @Value("${dashboard.feature.statisticsDown}")
     private boolean statisticsDown;
 
-    @Value("${dashboard.feature.surfAccessBanner:true}")
+    @Value("${dashboard.feature.surfAccessBanner:false}")
     private boolean surfAccessBannerEnabled;
 
     @Value("${dashboard.hide_tabs}")
