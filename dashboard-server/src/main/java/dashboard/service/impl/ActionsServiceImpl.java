@@ -193,7 +193,7 @@ public class ActionsServiceImpl implements ActionsService {
 
         savedAction = savedAction.unbuild().rejected(false).build();
         if (!savedAction.isRejected()) {
-            List<String> idpEmails = sabClient.getSabEmailsForOrganization(action.getIdpId(), "SURFconextverantwoordelijke")
+            List<String> idpEmails = sabClient.getSabEmailsForOrganization(action.getIdpId(), "govconextverantwoordelijke")
                     .stream().map(SabPerson::getEmail).collect(toList());
             LOG.info("Sending emails 'automatic connection made' to IdP contact persons {}", idpEmails);
             if (!CollectionUtils.isEmpty(idpEmails)) {

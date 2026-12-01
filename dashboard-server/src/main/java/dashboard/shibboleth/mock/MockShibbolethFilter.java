@@ -68,15 +68,15 @@ public class MockShibbolethFilter extends GenericFilterBean {
                 case "admin":
                     wrapper.setHeader(Shib_MemberOf.getValue(), "dashboard.admin");
                     wrapper.setHeader(Shib_SURFautorisaties.getValue(),
-                            "urn:mace:surfnet.nl:surfnet.nl:sab:role:SURFconextverantwoordelijke;" +
-                                    "urn:mace:surfnet.nl:surfnet.nl:sab:organizationGUID:ad93daef-0911-e511-80d0-005056956c1a");
+                            "urn:mace:surfnet.nl:surfnet.nl:gab:role:govconextverantwoordelijke;" +
+                                    "urn:mace:surfnet.nl:surfnet.nl:gab:organizationGUID:ad93daef-0911-e511-80d0-005056956c1a");
                     wrapper.setHeader(Shib_AuthnContext_Class.getValue(), authnContextClass);
                     break;
                 case "viewer":
                     wrapper.setHeader(Shib_MemberOf.getValue(), "dashboard.viewer");
                     wrapper.setHeader(Shib_SURFautorisaties.getValue(),
-                            "urn:mace:surfnet.nl:surfnet.nl:sab:organizationGUID:ad93daef-0911-e511-80d0-005056956c1a;" +
-                                    "urn:mace:surfnet.nl:surfnet.nl:sab:role:SURFconextbeheerder");
+                            "urn:mace:surfnet.nl:surfnet.nl:gab:organizationGUID:ad93daef-0911-e511-80d0-005056956c1a;" +
+                                    "urn:mace:surfnet.nl:surfnet.nl:gab:role:govconextbeheerder");
                     wrapper.setHeader(Shib_AuthnContext_Class.getValue(), authnContextClass);
                     break;
                 default:

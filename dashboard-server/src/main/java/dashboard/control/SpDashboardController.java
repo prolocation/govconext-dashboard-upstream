@@ -59,7 +59,7 @@ public class SpDashboardController extends BaseController {
 
         // get data
         String idpEntityId = serviceConnectionRequest.getIdpEntityId();
-        Collection<SabPerson> sabPersons = sabClient.getSabEmailsForOrganization(idpEntityId, "SURFconextverantwoordelijke");
+        Collection<SabPerson> sabPersons = sabClient.getSabEmailsForOrganization(idpEntityId, "govconextverantwoordelijke");
 
         Optional<IdentityProvider> optionalIdp = manage.getIdentityProvider(idpEntityId, false);
         String spEntityId = serviceConnectionRequest.getSpEntityId();

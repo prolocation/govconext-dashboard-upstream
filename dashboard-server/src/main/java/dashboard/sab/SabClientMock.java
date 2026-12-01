@@ -30,8 +30,8 @@ import static java.util.Arrays.asList;
  */
 public class SabClientMock implements Sab {
 
-    private static final SabRole ROLE_BEHEERDER = new SabRole("CONBEH", "SURFconextbeheerder");
-    private static final SabRole ROLE_VERANTWOORDELIJKE = new SabRole("CONVER", "SURFconextverantwoordelijke");
+    private static final SabRole ROLE_BEHEERDER = new SabRole("CONBEH", "govconextbeheerder");
+    private static final SabRole ROLE_VERANTWOORDELIJKE = new SabRole("CONVER", "govconextverantwoordelijke");
 
     private final List<SabPerson> sabPersons = ImmutableList.of(
             new SabPerson("Hans", "", "Janssen", "hjanssen", "hjanssen@surfnet.nl", asList(ROLE_BEHEERDER)),

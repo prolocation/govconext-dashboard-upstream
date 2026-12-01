@@ -82,7 +82,7 @@ class InviteRequest extends React.Component {
           }))
           const emails = { ...this.state.emails }
           const {connectionRequest} = this.state;
-          sabPersons.forEach((p) => (emails[p.uid] = p.roles.includes('SURFconextverantwoordelijke')))
+          sabPersons.forEach((p) => (emails[p.uid] = p.roles.includes('govconextverantwoordelijke')))
           this.setState({
             allServiceProviders: res[0].payload.apps,
             sps: res[0].payload.apps
