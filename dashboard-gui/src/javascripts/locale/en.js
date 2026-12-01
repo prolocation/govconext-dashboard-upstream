@@ -34,7 +34,7 @@ I18n.translations.en = {
         loginRequired: 'Please log in for more information',
         super_user_switch: 'Switch identity',
         welcome_txt:
-            'Here you will find all the applications connected to SURFconext. Log in for information tailored to your institution.',
+            'Here you will find all the applications connected to SURFconext. Log in for information tailored to your organisation.',
     },
     forms: {
         required: '{{name}} is a required field',
@@ -56,7 +56,7 @@ I18n.translations.en = {
         policies: 'Authorization policies',
         history: 'Tickets',
         stats: 'Statistics',
-        my_idp: 'My institution',
+        my_idp: 'My organisation',
         invite_request: 'Invite',
     },
 
@@ -84,14 +84,13 @@ I18n.translations.en = {
             },
             license: {
                 has_license_sp: 'Yes, with SP',
-                has_license_surfmarket: 'Yes, with SURF',
                 name: 'License',
                 not_needed: 'No',
                 unknown: 'Unknown',
             },
             used_by_idp: {
                 all: 'All',
-                name: 'Offered by my institution',
+                name: 'Offered by my organisation',
                 no: 'No',
                 yes: 'Yes',
             },
@@ -119,7 +118,7 @@ I18n.translations.en = {
             entity_category: {
                 name: 'eduGAIN Entity Category',
                 tooltip:
-                    'Applications can comply to an \'entity categories\'.<br>See the <a href="https://support.surfconext.nl/dashboard-help-entitycategories" target="_blank" rel="noopener noreferrer">wiki</a> for more information. Here you can filter on applications adhering to a certain category.',
+                    'Applications can comply to an \'entity categories\'.<br>See the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">wiki</a> for more information. Here you can filter on applications adhering to a certain category.',
                 code_of_conduct: 'Code of Conduct',
                 code_of_conduct2: 'Code of Conduct v2',
                 research_and_scholarship: 'Research and Scholarship',
@@ -128,15 +127,15 @@ I18n.translations.en = {
                     'Check this to filter on applications that<br>have all the checked entity categories.<br><br>The default unchecked behaviour is to<br>filter the applications that have one of the <br>checked entity categories.',
             },
             strong_authentication: {
-                name: 'SURFsecureID enabled',
+                name: 'govSecureID enabled',
                 tooltip:
-                    'SURFsecureID second factor authentication is required.<br>For more information see the <a href="https://support.surfconext.nl/idp-help-en" target="_blank" rel="noopener noreferrer">wiki</a>.',
+                    'govSecureID second factor authentication is required.<br>For more information see the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/54624259/Identity+Provider+IdP+aansluitproces" target="_blank" rel="noopener noreferrer">wiki</a>.',
                 none: 'None',
             },
             mfa: {
                 name: 'MFA enabled',
                 tooltip:
-                    'Multi factor authentication by the IdP is required.<br>For more information see the <a href="https://support.surfconext.nl/mfa-nl" target="_blank" rel="noopener noreferrer">wiki</a>.',
+                    'Multi factor authentication by the IdP is required.<br>For more information see the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/421822465/govSecureID+Levels+of+Assurance+LoA" target="_blank" rel="noopener noreferrer">wiki</a>.',
                 none: 'None',
                 other: 'Other',
             },
@@ -148,13 +147,13 @@ I18n.translations.en = {
             arp: {
                 name: 'Released attributes',
                 tooltip:
-                    'More info about these attributes can be found in the <a href="https://support.surfconext.nl/attributes-nl" target="_blank" rel="noopener noreferrer">wiki</a>.',
+                    'More info about these attributes can be found in the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/57245721/SAML+attributen" target="_blank" rel="noopener noreferrer">wiki</a>.',
                 info_html:
                     'It is possible that more attributes are being released to the application through means of attribute manipulation.',
             },
             type_consent: {
                 tooltip:
-                    'Which way new users are asked to give consent before using the application.<br>See the <a target="_blank" rel="noopener noreferrer" href="https://support.surfconext.nl/dashboard-help-consent">wiki</a> for more information.',
+                    'Which way new users are asked to give consent before using the application.<br>See the <a target="_blank" rel="noopener noreferrer" href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview">wiki</a> for more information.',
                 name: 'Type of consent',
                 no_consent: 'No screen',
                 minimal_consent: 'Consent screen',
@@ -188,7 +187,7 @@ I18n.translations.en = {
             },
             connected_resource_servers: 'Resource servers',
             sirtfi_security: 'Sirtfi Security',
-            ssid: 'SURFsecureID',
+            ssid: 'govsecure',
             privacy: 'Privacy',
             consent: 'Consent',
             back: 'Back',
@@ -201,11 +200,11 @@ I18n.translations.en = {
             approved: 'approved',
             denied: 'denied',
             institutions_header: {
-                one: 'Used by 1 institution',
-                other: 'Used by {{count}} institutions',
-                zero: 'Used by no institutions',
+                one: 'Used by 1 organisation',
+                other: 'Used by {{count}} organisations',
+                zero: 'Used by no organisations',
             },
-            institutions: 'Institutions',
+            institutions: 'Organisations',
             provided_information: '{{organisation}} provided the following information',
             connect_service: 'Connect this application',
             connect_service_single_tenant: 'Request this application',
@@ -243,14 +242,14 @@ I18n.translations.en = {
             search: 'Search',
             search_hint: 'Search applications...',
             add_services_hint:
-                'Can\'t find the application you\'re looking for? Send your contact at that application an email that you would like to use the application through <a href="http://support.surfconext.nl/getconexted" target="_blank" rel="noopener noreferrer">SSO using SURFconext</a>, so you can authenticate using your institutional account, and that that is both more secure and more efficient for all parties involved. And that it makes the application more attractive for other institutions, also outside of the Netherlands. Advise them to look into it and send an email to support@surfconext.nl requesting contact to discuss connecting the application.',
+                'Can\'t find the application you\'re looking for? Send your contact at that application an email that you would like to use the application through <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/55345153/Service+Provider+SP+aansluitproces" target="_blank" rel="noopener noreferrer">SSO using govconext</a>, so you can authenticate using your organisational account, and that that is both more secure and more efficient for all parties involved. And that it makes the application more attractive for other organisations, also outside of the Netherlands. Advise them to look into it and send an email to ondersteuning@govroam.nl requesting contact to discuss connecting the application.',
         },
         settings: {
             title: 'Application settings',
             menu: {
                 consent: 'Consent',
                 authorization_policy: 'Authorization policy',
-                surf_secure_id: 'SURFsecureID',
+                surf_secure_id: 'govSecureID',
                 mfa: 'MFA',
             },
         },
@@ -262,7 +261,7 @@ I18n.translations.en = {
         support: 'Support pages',
         login: 'Login page',
         registration_info_html:
-            'This application provider is available in SURFconext through <a href="https://support.surfconext.nl/edugain" target="_blank" rel="noopener noreferrer">eduGAIN</a>. The application provider is registered by the following federation: <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{url}}</a>.',
+            'This application provider is available in SURFconext through <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">eduGAIN</a>. The application provider is registered by the following federation: <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{url}}</a>.',
         registration_policy: 'Registration policy',
         privacy_statement: 'Privacy statement',
         metadata_link: 'Metadata',
@@ -270,30 +269,22 @@ I18n.translations.en = {
 
     license_info_panel: {
         title: 'License information',
-        has_license_surfmarket_html:
-            'License available via <a href="https://mijn.surfmarket.nl" target="_blank" rel="noopener noreferrer">Mijn SURFmarket</a>.',
         has_license_sp_html:
             'A license for <a href="{{serviceUrl}}" target="_blank" rel="noopener noreferrer">{{serviceName}}</a> can be acquired from {{organisation}}, the supplier of this application.',
         has_license_sp_html_no_service_url:
             'A license for {{serviceName}} can be acquired from {{organisation}}, the supplier of this application.',
         no_license_html:
-            'Your institution has no valid license available via <a href="https://mijn.surfmarket.nl" target="_blank" rel="noopener noreferrer">Mijn SURFmarket</a>.',
+            'Your organisation has no valid license for this application.',
         not_needed_html: 'This application does not require a license.',
         unknown_license: 'It is unknown whether a license is required or not.',
         no_license_description_html:
-            '' +
-            '<ul>' +
-            '   <li>Your institution can obtain a license from <a href="https://mijn.surfmarket.nl" target="_blank" rel="noopener noreferrer">Mijn SURFmarket</a>.</li>' +
-            '</ul>' +
-            '<br />In some cases this license needs to be obtained directly from the application supplier.',
+            'A license needs to be obtained directly from the application supplier.',
         unknown_license_description_html:
             'There could be multiple reasons:' +
             '<ul>' +
-            '   <li>SURF or another institution is offering this application for free.</li>' +
+            '   <li>govroam or another organisation is offering this application for free.</li>' +
             '   <li>The license needs to be obtained directly from the application supplier.</li>' +
-            '   <li>The license hasn\'t been added to <a href="https://mijn.surfmarket.nl" target="_blank" rel="noopener noreferrer">Mijn SURFmarket</a>\'s administration yet.</li>' +
-            '</ul>' +
-            '<p>If necessary, SURF will contact the application supplier or <a href="https://mijn.surfmarket.nl" target="_blank" rel="noopener noreferrer">Mijn SURFmarket</a> before activating the connection.</p>',
+            '</ul>',
     },
 
     license_info: {
@@ -319,19 +310,19 @@ I18n.translations.en = {
         disconnect: 'Read how to deactivate the connection',
         normen_kader: 'Information regarding AVG/GDPR',
         normen_kader_html:
-            'For this application the supplier has published information stating which data they process and where they process this data. You can find this information on the <a href="https://support.surfconext.nl/dashboard-info-avg" target="_blank" rel="noopener noreferrer">wiki</a>. During 2018 we will incorporate this information in a new version of this Dashboard.',
+            'For this application the supplier has published information stating which data they process and where they process this data. You can find this information on the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">wiki</a>. During 2018 we will incorporate this information in a new version of this Dashboard.',
         no_normen_kader_html:
             'For this application the supplier has not yet provided AVG/GDPR information; information stating which data they process and where they process this data can be requested at the supplier.',
         single_tenant_service: 'Single tenant application',
         single_tenant_service_html:
-            '{{name}} is a single-tenant application, which means the supplier needs to create a new instance for every customer before it is ready for use. For more information about single tenant applications see the <a href="https://support.surfconext.nl/dashboard-info-singletenant" target="_blank" rel="noopener noreferrer">SURF wiki</a>.',
+            '{{name}} is a single-tenant application, which means the supplier needs to create a new instance for every customer before it is ready for use. For more information about single tenant applications see the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">govroam wiki</a>.',
         interfed_source: 'Federation source',
         publish_in_edugain_date: 'Published in eduGAIN on:',
-        supports_ssa: 'SURFsecureID enabled',
+        supports_ssa: 'govSecureID enabled',
         minimalLoaLevel:
-            'For logging in to this service, second factor authentication is required via SURFsecureID. All users are required to use a token with at least the following Level of Assurance (LoA): <code>{{minimalLoaLevel}}</code>. For more information see the <a href="https://support.surfconext.nl/loa-en" target="_blank" rel="noopener noreferrer">wiki</a>.',
+            'For logging in to this service, second factor authentication is required via govSecureID. All users are required to use a token with at least the following Level of Assurance (LoA): <code>{{minimalLoaLevel}}</code>. For more information see the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/421822465/govSecureID+Levels+of+Assurance+LoA" target="_blank" rel="noopener noreferrer">wiki</a>.',
         minimalLoaLevelIdp:
-            'For logging in to this service, second factor authentication is required via SURFsecureID. All users from your institution are required to use a token with at least the following Level of Assurance (LoA): <code>{{minimalLoaLevel}}</code>. For more information see the <a href="https://support.surfconext.nl/loa-en" target="_blank" rel="noopener noreferrer">wiki</a>.',
+            'For logging in to this service, second factor authentication is required via govSecureID. All users from your organisation are required to use a token with at least the following Level of Assurance (LoA): <code>{{minimalLoaLevel}}</code>. For more information see the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/421822465/govSecureID+Levels+of+Assurance+LoA" target="_blank" rel="noopener noreferrer">wiki</a>.',
         supportsSsaTooltip: 'Services can also dynamically request a specific LoA during authentication.',
         entity_categories: 'Supported Entity Categories',
         entity_category: {
@@ -342,14 +333,14 @@ I18n.translations.en = {
         },
         aansluitovereenkomst: 'Connection agreement',
         aansluitovereenkomstRefused:
-            '{{organisation}} has refused to sign the SURFconext connection agreement with SURF. Read more about this policy on the <a href="https://support.surfconext.nl/dashboard-info-trust" target="_blank" rel="noopener noreferrer">SURF wiki</a>.',
+            '{{organisation}} has refused to sign the SURFconext connection agreement with SURF. Read more about this policy on the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">govroam wiki</a>.',
         vendorInfo: 'This application is offered by {{organisation}}.',
         privacyInformation: 'Privacy information',
         privacyInformationInfo: '{{organisation}} has not delivered any privacy information.',
         contractualBase: {
-            na: 'No info on contractual basis available: for any questions, please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a>.',
+            na: 'No info on contractual basis available: for any questions, please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a>.',
             ao: '{{organisation}} has signed the SURFconext connection agreement.',
-            ix: 'Application offered by SURFconext member institution.',
+            ix: 'Application offered by SURFconext member organisation.',
             'r&s+coco':
                 'eduGAIN application that has agreed to the Data Protection Code of Conduct and belongs to the Research & Scholarship entity category.',
             entree: 'Member of the Kennisnet Entree-federation.',
@@ -359,7 +350,7 @@ I18n.translations.en = {
                 'Application offered through the international research and education community via eduGAIN.',
         },
         contractualBaseWiki:
-            'See <a href="https://support.surfconext.nl/contract-info-nl" target="_blank" rel="noopener noreferrer">wiki</a>.',
+            'See <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">wiki</a>.',
     },
 
     attributes_policy_panel: {
@@ -437,11 +428,11 @@ I18n.translations.en = {
     },
     idp_usage_panel: {
         title: 'Used by',
-        subtitle: 'The following institutions are connected to {{name}}.',
-        subtitle_none: 'There are no institutions connected to {{name}}.',
+        subtitle: 'The following organisations are connected to {{name}}.',
+        subtitle_none: 'There are no organisations connected to {{name}}.',
         subtitle_single_tenant:
-            'When you want to know which institutes use {{name}} through SURFconext, please send an email with your question to support@surfconext.nl.',
-        institution: 'Institution',
+            'When you want to know which institutes use {{name}} through govconext, please send an email with your question to ondersteuning@govroam.nl.',
+        institution: 'Organisation',
     },
     sirtfi_panel: {
         title: 'The Sirtfi contact persons for {{name}}',
@@ -470,13 +461,13 @@ I18n.translations.en = {
         securityMeasures: 'What security measures has the supplier taken?',
         privacyStatementURLen: 'What is the privacy statement url?',
         privacyStatementURLnl: 'What is the privacy statement url?',
-        dpaType: 'How are processing agreements arranged with the institution/customer?',
+        dpaType: 'How are processing agreements arranged with the organisation/customer?',
         otherInfo: 'Other data privacy and security information',
         noInformation: 'No info supplied by provider',
         dpaTypeEnum: {
             dpa_not_applicable: 'The application is not a processor according to GDPR',
             dpa_in_surf_agreement: 'Agreements are dealt with through SURF',
-            dpa_model_surf: 'We are open to signing the SURF model contract/we have signed the SURF model contract',
+            dpa_model_surf: 'We are open to signing the govroam model contract/we have signed the govroam model contract',
             dpa_supplied_by_service: "We have arranged the company's data processing agreement",
             other: 'Other',
         },
@@ -485,9 +476,9 @@ I18n.translations.en = {
         title: 'Consent new users',
         subtitle: 'New users will be asked permission for sending personal data to this application.',
         subtitle2:
-            'You can add an optional message/warning to the information/consent screen, for example to indicate the current application is <i>not an official application</i> of the institution and thus the user should not expect any support from the institution. For more information, please refer to our <a target="_blank" rel="noopener noreferrer" href="https://support.surfconext.nl/dashboard-help-consent">wiki</a> (in Dutch).',
+            'You can add an optional message/warning to the information/consent screen, for example to indicate the current application is <i>not an official application</i> of the organisation and thus the user should not expect any support from the organisation. For more information, please refer to our <a target="_blank" rel="noopener noreferrer" href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview">wiki</a> (in Dutch).',
         subtitle2Viewer:
-            ' On this page you can view in which way users will be asked for consent before they are sent to {{name}}. The different settings for consent are explained on <a target="_blank" rel="noopener noreferrer" href="https://support.surfconext.nl/dashboard-help-consent">this wiki page</a>.',
+            ' On this page you can view in which way users will be asked for consent before they are sent to {{name}}. The different settings for consent are explained on <a target="_blank" rel="noopener noreferrer" href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview">this wiki page</a>.',
         no_consent: 'Do not display information/consent screen about user attributes',
         minimal_consent: 'Display information screen (do not ask users for explicit consent)',
         default_consent: 'Explicitly ask users for consent to release their attributes',
@@ -501,27 +492,27 @@ I18n.translations.en = {
         explanationPt_tooltip: 'This custom message will be appended to the Portuguese consent screen for new users.',
         save: 'Submit changes',
         request: 'Request change',
-        loa_level: 'SURFsecureID Level of Assurance (LoA)',
+        loa_level: 'govSecureID Level of Assurance (LoA)',
         defaultLoa: 'LoA 1: Password authentication through SURFconext at the users home IdP',
         loa1_5: 'LoA 1.5 (see the wiki for more info)',
         loa2: 'LoA 2 (see the wiki for more info)',
         loa3: 'LoA 3 (see the wiki for more info)',
     },
     ssid_panel: {
-        title: 'SURFsecureID',
+        title: 'govSecureID',
         subtitle:
-            'With <a href="https://support.surfconext.nl/secureid-dev-en" target="_blank" rel="noopener noreferrer">SURFsecureID</a> you can better secure access to services with strong authentication. ',
+            'With <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/418545699/govSecureID+voor+extra+beveiliging+van+je+account" target="_blank" rel="noopener noreferrer">govSecureID</a> you can better secure access to services with strong authentication. ',
         subtitle2:
-            'A user logs in with username and password (the first factor) and SURFsecureID takes care of the second factor authentication like via a mobile app or USB key.',
+            'A user logs in with username and password (the first factor) and govSecureID takes care of the second factor authentication like via a mobile app or USB key.',
         subtitle3:
-            'By choosing a higher <a href="https://support.surfconext.nl/loa-en" target="_blank" rel="noopener noreferrer">Level of Assurance (LoA)</a> you can add additional protection to your service by adding a second factor to the user\'s login.',
+            'By choosing a higher <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/421822465/govSecureID+Levels+of+Assurance+LoA" target="_blank" rel="noopener noreferrer">Level of Assurance (LoA)</a> you can add additional protection to your service by adding a second factor to the user\'s login.',
         highestLoaReached:
-            'You already have the highest LoA setting. For security reasons you can not request a lower LoA in this form. Please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> if you want to lower the LoA for this application.',
+            'You already have the highest LoA setting. For security reasons you can not request a lower LoA in this form. Please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> if you want to lower the LoA for this application.',
         appHasLoaLevel:
-            'You can not request a Loa setting for this application. This application already has a Loa setting configured to be applied for all institutions. ',
+            'You can not request a Loa setting for this application. This application already has a Loa setting configured to be applied for all organisations. ',
     },
     how_to_connect_panel: {
-        accept: 'I hereby certify that I have read these terms and that I accept them on behalf of my institution.',
+        accept: 'I hereby certify that I have read these terms and that I accept them on behalf of my organisation.',
         accept_disconnect: 'Yes, I agree that {{app}} will no longer be available to my organization',
         attributes: 'attributes',
         attributes_policy: 'attribute policy',
@@ -532,7 +523,7 @@ I18n.translations.en = {
         check: 'Check the',
         checklist: 'Finish this checklist before activating the connection:',
         processing_agreements:
-            'Check whether your institution needs a <a href="https://support.surfconext.nl/dashboard-help-vwo" target="_blank" rel="noopener noreferrer">processing agreement</a> for this application, and if so, has signed one.',
+            'Check whether your organisation needs a <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">processing agreement</a> for this application, and if so, has signed one.',
         comments_description: 'Comments will be sent to SURFconext.',
         comments_placeholder: 'Enter comments here...',
         comments_title: 'Any additional comments?',
@@ -543,20 +534,20 @@ I18n.translations.en = {
         disconnect: 'Deactivate application',
         disconnect_title: 'Deactivate connection with {{app}}',
         done_disconnect_subtitle_html:
-            'You will be contacted about the further steps needed to finalize this deactivation. If you have any questions before that, please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a>.',
+            'You will be contacted about the further steps needed to finalize this deactivation. If you have any questions before that, please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a>.',
         done_disconnect_subtitle_html_with_jira_html:
-            'You will be contacted about the further steps needed to finalize this deactivation. If you have any questions before that, please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
+            'You will be contacted about the further steps needed to finalize this deactivation. If you have any questions before that, please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
         done_disconnect_title: 'Deactivation requested!',
         done_disconnect_subtitle_html_with_jira_html_after_invite:
-            'You will be contacted if there are further steps needed to finalize this deactivation. If you have any questions before that, please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
+            'You will be contacted if there are further steps needed to finalize this deactivation. If you have any questions before that, please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
         done_disconnect_title_after_invite: 'Request for deactivation accepted!',
         done_subtitle_html:
-            'You will be contacted about the further steps needed to finalize this connection. If you have any questions before that, please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a>.',
+            'You will be contacted about the further steps needed to finalize this connection. If you have any questions before that, please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a>.',
         done_subtitle_with_jira_html:
-            'You will be contacted about the further steps needed to finalize this connection. If you have any questions before that, please contact <a href="mailto:support@surfconext.nl?subject=Question about connection {{jiraKey}}">support@surfconext.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
+            'You will be contacted about the further steps needed to finalize this connection. If you have any questions before that, please contact <a href="mailto:ondersteuning@govroam.nl?subject=Question about connection {{jiraKey}}">ondersteuning@govroam.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
         done_title: 'Connection requested!',
         done_subtitle_with_jira_html_after_invite:
-            'You will be contacted about the further steps needed to finalize this connection. If you have any questions before that, please contact <a href="mailto:support@surfconext.nl?subject=Question about connection {{jiraKey}}">support@surfconext.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
+            'You will be contacted about the further steps needed to finalize this connection. If you have any questions before that, please contact <a href="mailto:ondersteuning@govroam.nl?subject=Question about connection {{jiraKey}}">ondersteuning@govroam.nl</a> and include the following ticket number in the subject: {{jiraKey}}.',
         done_title_after_invite: 'Request for connection accepted!',
         rejected_without_interaction_title: 'Connection failed!',
         rejected_without_interaction_subtitle: 'Something went wrong while connecting.', // TODO: change text
@@ -567,9 +558,9 @@ I18n.translations.en = {
             before: 'SURF has permission to forward the ',
         },
         info_connection_without_interaction:
-            'This application provider allows institutions to connect immediately. There is no need to wait for this connection request to be processed, you can use the application right away!',
+            'This application provider allows organisations to connect immediately. There is no need to wait for this connection request to be processed, you can use the application right away!',
         info_connection_share_institution:
-            'This application provider is an application offered by your Institution and therefore the connection can be made directly: you can use the application immediately!',
+            'This application provider is an application offered by your Organisation and therefore the connection can be made directly: you can use the application immediately!',
         info_sub_title:
             'You can activate a connection from this dashboard. We advise you to follow the checklist and check the specific information for this app before you activate.',
         info_sub_invite_title:
@@ -579,16 +570,16 @@ I18n.translations.en = {
         jira_unreachable_description: 'It is currently not possible to do a request. Please try again later.',
         jira_down: 'Ticketing system not available',
         jira_down_description:
-            'The ticketing system is not available so change requests can not be processed right now. Please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> to make a change.',
+            'The ticketing system is not available so change requests can not be processed right now. Please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> to make a change.',
         license: 'license',
         license_info: 'license information',
         obtain_license: {
             after: ' for using {{app}}.',
-            before: 'It is the responsibility of my institution to obtain a ',
+            before: 'It is the responsibility of my organisation to obtain a ',
         },
         provide_attributes: {
             after: '.',
-            before: 'It is the responsibility of my institution to provide the correct ',
+            before: 'It is the responsibility of my organisation to provide the correct ',
         },
         read: 'Read the',
         single_tenant_service_warning:
@@ -596,13 +587,13 @@ I18n.translations.en = {
         terms_title: 'By requesting an activation you accept these terms',
         wiki: 'wiki for this application',
         aansluitovereenkomst_accept:
-            'I agree with connecting an application which has not signed the SURFconext connection agreement.',
+            'I agree with connecting an application which has not signed the govconext connection agreement.',
         not_published_in_edugain_idp: 'eduGAIN application',
         not_published_in_edugain_idp_info:
-            "The application {{name}} can not be connected because your institution is not published in eduGAIN. To publish your institution in eduGAIN, please tick 'Published in eduGAIN' under 'My Institute' and create a change request.",
+            "The application {{name}} can not be connected because your organisation is not published in eduGAIN. To publish your organisation in eduGAIN, please tick 'Published in eduGAIN' under 'My Institute' and create a change request.",
         edit_my_idp_link: "Create change request in 'My Institute'",
         disconnect_jira_info:
-            'If you want more information about the progress on this issue please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> and include the ticket number in the subject: {{jiraKey}}',
+            'If you want more information about the progress on this issue please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> and include the ticket number in the subject: {{jiraKey}}',
         invite_denied: 'Ticket {{jiraKey}} was successfully updated with your rejection.',
         invite_accepted: 'Ticket {{jiraKey}} was successfully updated with your approval.',
         deny: 'Deny invition',
@@ -613,17 +604,17 @@ I18n.translations.en = {
         invite_action_collision_title: 'Application {{app}} is already connected.',
         invite_action_collision_subtitle: 'Mid-air collision detected.',
         invite_action_collision:
-            'The invitation to connect to {{app}} was already accepted. Perhaps a colleague has already accepted the invite? If you have any question please contact <a href="mailto:support@surfconext.nl?subject={{jiraKey}}">support@surfconext.nl</a> and include the ticket number in the subject: {{jiraKey}}.',
+            'The invitation to connect to {{app}} was already accepted. Perhaps a colleague has already accepted the invite? If you have any question please contact <a href="mailto:ondersteuning@govroam.nl?subject={{jiraKey}}">ondersteuning@govroam.nl</a> and include the ticket number in the subject: {{jiraKey}}.',
         test_connected_no_connection_title: 'Application {{app}} can not be connected.',
         test_connected_no_connection_subtitle:
-            'The status of your institution is staging and therefore no applications can connect.',
+            'The status of your organisation is staging and therefore no applications can connect.',
         test_connected_no_connection:
-            'If you want to change the status of your institution please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a>.',
+            'If you want to change the status of your organisation please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a>.',
         activate_with_email: {
-            title: 'Contact at institution for this application',
+            title: 'Contact at organisation for this application',
             subTitle:
-                'In case the application provider wants to contact someone at your institution about this connection, who can they contact?',
-            emailPlaceholder: 'Contact person at your institution',
+                'In case the application provider wants to contact someone at your organisation about this connection, who can they contact?',
+            emailPlaceholder: 'Contact person at your organisation',
             invalidEmail: 'Invalid email',
             emailRequired: 'Email required',
             disclaimer: 'I opt not to share any name with the application provider',
@@ -633,7 +624,7 @@ I18n.translations.en = {
         title: 'Application usage',
         download: 'Export',
         error_html:
-            'Stats are currently unavailable. <a href="mailto:support@surfconext.nl">Contact support</a> for more information.',
+            'Stats are currently unavailable. <a href="mailto:ondersteuning@govroam.nl">Contact support</a> for more information.',
     },
     contact: {
         email: 'Application support email',
@@ -680,9 +671,9 @@ I18n.translations.en = {
             minute: 'Minute',
             all: 'Entire period: from ⇨ until',
         },
-        helpLink: 'https://support.surfconext.nl/dashboard-help-nl#Beschikbaredienstenactiveren-Statistieken',
+        helpLink: 'https://wiki.support.govroam.nl/wiki/spaces/govconext/overview',
         stats_down_description:
-            'The statistics backend is currently not available. We are working hard to fix the problem. Please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> to request statistics.',
+            'The statistics backend is currently not available. We are working hard to fix the problem. Please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> to request statistics.',
     },
     chart: {
         title: 'Logins and users per day',
@@ -697,7 +688,7 @@ I18n.translations.en = {
         allLogins: '# Logins',
         uniqueLogins: 'Unique logins',
         sp: 'Application',
-        idp: 'Institution',
+        idp: 'Organisation',
     },
     clipboard: {
         copied: 'Copied!',
@@ -711,7 +702,7 @@ I18n.translations.en = {
     server_error: {
         title: "You don't have sufficient access right to access the Dashboard application.",
         description_html:
-            'Please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> if you think this is incorrect.',
+            'Please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> if you think this is incorrect.',
     },
     not_found: {
         title: 'OOPS, I currently can’t show you that page.',
@@ -719,10 +710,10 @@ I18n.translations.en = {
         reasonLoginPre: 'You’re trying to access a page where you need to log in for. Please press ',
         reasonLoginPost: ' and see if that takes you to the page you tried to access.',
         reasonHelp:
-            'You don’t have the right authorisation to access that URL. Please check the <a href="https://support.surfconext.nl/idp-help-en" target="_blank" rel="noopener noreferrer">Help pages</a> to see who should be able to access what.',
+            'You don’t have the right authorisation to access that URL. Please check the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/54624259/Identity+Provider+IdP+aansluitproces" target="_blank" rel="noopener noreferrer">Help pages</a> to see who should be able to access what.',
         reasonRemoved: 'The URL you tried to access does not exist (anymore). Sorry.',
         reasonUnknown:
-            'You ran into something else, need help and/or maybe we have to fix this. Send us a mail at <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> so we can have a look.',
+            'You ran into something else, need help and/or maybe we have to fix this. Send us a mail at <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> so we can have a look.',
     },
     logout: {
         title: 'Logout completed successfully.',
@@ -732,21 +723,21 @@ I18n.translations.en = {
     footer: {
         tips_or_info: 'Need tips or info?',
         help_html:
-            '<a href="https://support.surfconext.nl/idp-help-en" target="_blank" rel="noopener noreferrer">Help</a>',
-        surf_html: '<a href="https://www.surf.nl/en" target="_blank" rel="noopener noreferrer">SURF</a>',
+            '<a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/54624259/Identity+Provider+IdP+aansluitproces" target="_blank" rel="noopener noreferrer">Help</a>',
+        surf_html: '<a href="https://www.govroam.nl" target="_blank" rel="noopener noreferrer">govroam</a>',
         terms_html:
-            '<a href="https://support.surfconext.nl/terms-en" target="_blank" rel="noopener noreferrer">Terms of Service</a>',
-        contact_html: '<a href="mailto:support@surfconext.nl">support@surfconext.nl</a>',
+            '<a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">Terms of Service</a>',
+        contact_html: '<a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a>',
     },
 
     my_idp: {
-        title: 'My institution',
+        title: 'My organisation',
         general_information: 'General information',
         english: 'English',
         dutch: 'Dutch',
         roles: 'Roles',
         sub_title_html:
-            'The following roles have been assigned (<a target="_blank" rel="noopener noreferrer" href="https://support.surfconext.nl/rolverdeling">more info</a>):',
+            'The following roles have been assigned (<a target="_blank" rel="noopener noreferrer" href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/54624259/Identity+Provider+IdP+aansluitproces">more info</a>):',
         role: 'Role',
         users: 'User(s)',
         settings: 'Settings',
@@ -762,11 +753,11 @@ I18n.translations.en = {
         services_title_none: 'None',
         service_name: 'Application name',
         license_contact_html:
-            'Primary License contact person (<a target="_blank" rel="noopener noreferrer" href="https://support.surfconext.nl/dashboard-help-nl#Beschikbaredienstenactiveren-HoekunjeopSURFconextaangeslotendienstenactiveren?">more info</a>):',
+            'Primary License contact person (<a target="_blank" rel="noopener noreferrer" href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview">more info</a>):',
         license_contact_name: 'Name',
         license_contact_email: 'Email',
         license_contact_phone: 'Phonenumber',
-        institution: 'Institution',
+        institution: 'Organisation',
         services: 'Applications',
         edit: 'Create change request',
         entity_id: 'Entity ID',
@@ -833,7 +824,7 @@ I18n.translations.en = {
         contact_email: {
             title: 'Contact email',
             tooltip:
-                "Attention: you are advised to use<br>a functional email address <br><br><ul><li>- admin@your-institution.nl</li><li>- tech@your-institution.nl</li><li>- helpdesk@your-institution.nl</li></ul><br>which doesn't change when<br>someone leaves your institution.",
+                "Attention: you are advised to use<br>a functional email address <br><br><ul><li>- admin@your-organisation.nl</li><li>- tech@your-organisation.nl</li><li>- helpdesk@your-organisation.nl</li></ul><br>which doesn't change when<br>someone leaves your organisation.",
         },
         contact_telephone: {
             title: 'Contact telephone',
@@ -853,22 +844,22 @@ I18n.translations.en = {
                 title: 'Support:<br>',
                 display: 'Support',
                 tooltip:
-                    'This address is referred to when end users are having difficulty logging in. Generally this is the help desk of the institution.<br><br>',
-                alttooltip: 'suggestion: application desk of the institution.',
+                    'This address is referred to when end users are having difficulty logging in. Generally this is the help desk of the organisation.<br><br>',
+                alttooltip: 'suggestion: application desk of the organisation.',
             },
             help: {
                 title: 'Support:<br>',
                 display: 'Support',
                 tooltip:
-                    'This address is referred to when end users are having difficulty logging in. Generally this is the help desk of the institution.<br><br>',
-                alttooltip: 'suggestion: application desk of the institution.',
+                    'This address is referred to when end users are having difficulty logging in. Generally this is the help desk of the organisation.<br><br>',
+                alttooltip: 'suggestion: application desk of the organisation.',
             },
             administrative: {
                 title: 'Administrative:<br>',
                 display: 'Administrative',
                 tooltip:
-                    "The administrative contact person of the IdP. This tends to be the person filling the role of 'SURFconext-verantwoordelijke'<br><br>",
-                alttooltip: "suggestion: person with the role 'SURFconext-verantwoordelijke'",
+                    "The administrative contact person of the IdP. This tends to be the person filling the role of 'govconext-verantwoordelijke'<br><br>",
+                alttooltip: "suggestion: person with the role 'govconext-verantwoordelijke'",
             },
             other: {
                 title: 'Other:<br>',
@@ -881,7 +872,7 @@ I18n.translations.en = {
                 display: 'Billing',
                 tooltip:
                     'The billing contact person of the IdP. This tends to be the person of the financial department<br><br>',
-                alttooltip: 'suggestion: financial department of the institution',
+                alttooltip: 'suggestion: financial department of the organisation',
             },
         },
         description: {
@@ -893,7 +884,7 @@ I18n.translations.en = {
         edit_message: 'You are able to edit the following fields.',
         save: 'Create change request',
         change_request_created:
-            'Change request sent to the SURFconext-team. The ticket number of the change request is {{jiraKey}}',
+            'Change request sent to the govconext-team. The ticket number of the change request is {{jiraKey}}',
         no_change_request_created: 'No change request is created as you did not change anything.',
         change_request_failed: 'Failed to create your change request.',
         comments: 'Comments',
@@ -914,12 +905,12 @@ I18n.translations.en = {
         pdp_unreachable: 'PDP unreachable',
         pdp_unreachable_description: 'Currently unable to fetch the policies from PDP. Please try again later.',
         pdp_active_info: 'Click to read more about when your rule is active.',
-        pdp_active_link: 'https://support.surfconext.nl/pdp-rule-active-after',
+        pdp_active_link: 'https://wiki.support.govroam.nl/wiki/spaces/govconext/overview',
         overview: {
             active: 'Active',
             description: 'Description',
             header: 'Authorization policies',
-            identityProviderNames: 'Institution(s)',
+            identityProviderNames: 'Organisation(s)',
             inactive: 'Inactive',
             name: 'Name',
             numberOfRevisions: 'Revisions',
@@ -940,7 +931,7 @@ I18n.translations.en = {
         new_value: '+ Add value',
         sab_info: " The value(s) must be valid roles in SAB e.g. 'Instellingsbevoegde'",
         values: 'Value(s)',
-        help_link: 'https://support.surfconext.nl/dashboard-help-attributes',
+        help_link: 'https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/57245721/SAML+attributen',
         attributeTooltip: 'Click to read more about attributes.',
     },
 
@@ -966,8 +957,8 @@ I18n.translations.en = {
         deny_message_pt: 'Portuguese message',
         description: 'Rule description',
         idps_placeholder: 'Select the Identity Providers - zero or more',
-        institutions: 'Institutions',
-        intro: 'Define who can access this application. Need help? <a href="https://support.surfconext.nl/dashboard-help-pdp" target="_blank" rel="noopener noreferrer">Read our manual.</a>',
+        institutions: 'Organisations',
+        intro: 'Define who can access this application. Need help? <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">Read our manual.</a>',
         isActive: 'Active',
         isActiveDescription: 'Mark the authorization policy active',
         isActiveInfo: ' Inactive authorization policies are not evaluated in enforcement decisions',
@@ -989,7 +980,7 @@ I18n.translations.en = {
             'Policies defined with a logical OR only require one of the attributes to match the attributes of the person requesting access.',
         save_changes: 'Save changes',
         service: 'Application',
-        spScopeInfo: "The available applications are scoped to your applications if you don't select an Institution",
+        spScopeInfo: "The available applications are scoped to your applications if you don't select an Organisation",
         sp_placeholder: 'Select the application provider - required',
         sub_title: 'Created by {{displayName}} on {{created}}',
         submit: 'Submit',
@@ -1008,7 +999,7 @@ I18n.translations.en = {
         denyAdvicePt: 'Deny message in Portuguese',
         denyRule: 'Access Permit rule?',
         description: 'Description',
-        identityProviderNames: 'Institution(s)',
+        identityProviderNames: 'Organisation(s)',
         name: 'Name',
         revision: 'Revision number',
         serviceProviderName: 'Application',
@@ -1070,7 +1061,7 @@ I18n.translations.en = {
             wont_doTooltip: 'The ticket will not be fixed.',
             cancelled: 'Cancelled',
             cancelledTooltip:
-                'The ticket was cancelled. If the ticket was an invite for a connection the Institution has denied the invite.',
+                'The ticket was cancelled. If the ticket was an invite for a connection the Organisation has denied the invite.',
             wont_fix: "Won't be fixed",
             wont_fixTooltip: 'The ticket will not be fixed.',
             resolved: 'Resolved',
@@ -1101,11 +1092,11 @@ I18n.translations.en = {
         search: 'Search applications...',
     },
     invite_request: {
-        info: 'An invite request results in a mail send to all selected contactpersons of an Institution with an invite to connect to the selected application or disconnect from the selected application. A <span class="emphasize">Connection Invite</span> or <span class="emphasize">Disconnection Invite</span> Jira ticket is created with the status <span class="emphasize">Waiting for customer</span>.',
-        selectIdp: 'Search and select an Institution...',
-        selectSpDisabled: 'First select an Institution',
+        info: 'An invite request results in a mail send to all selected contactpersons of an Organisation with an invite to connect to the selected application or disconnect from the selected application. A <span class="emphasize">Connection Invite</span> or <span class="emphasize">Disconnection Invite</span> Jira ticket is created with the status <span class="emphasize">Waiting for customer</span>.',
+        selectIdp: 'Search and select an Organisation...',
+        selectSpDisabled: 'First select an Organisation',
         selectSp: 'Now search and select the application...',
-        idp: 'Institution',
+        idp: 'Organisation',
         sp: 'Application',
         connectionRequestQuestion: 'Invite for a connection request or disconnection request?',
         connectionRequest: 'Connection request',
@@ -1125,7 +1116,7 @@ I18n.translations.en = {
     profile: {
         title: 'Profile',
         sub_title:
-            'The following profile data has been provided by your home institution. This data as well as your group membership data (e.g.SURFconext Teams) will be stored in SURFconext and shared with applications accessed via SURFconext.',
+            'The following profile data has been provided by your home organisation. This data as well as your group membership data (e.g.SURFconext Teams) will be stored in SURFconext and shared with applications accessed via SURFconext.',
         my_attributes: 'My attributes',
         attribute: 'Attribute',
         value: 'Value',
@@ -1136,15 +1127,15 @@ I18n.translations.en = {
         roles: {
             ROLE_DASHBOARD_ADMIN: {
                 name: 'SURFconext owner',
-                description: 'You are authorized on behalf of your institution to manage the application connections',
+                description: 'You are authorized on behalf of your organisation to manage the application connections',
             },
             ROLE_DASHBOARD_VIEWER: {
                 name: 'SURFconext maintainer',
                 description:
-                    'You are authorized on behalf of your institution to view the information about the applications',
+                    'You are authorized on behalf of your organisation to view the information about the applications',
             },
             ROLE_DASHBOARD_MEMBER: {
-                name: 'Institution member',
+                name: 'Organisation member',
                 description: 'You are a regular member of the dashboard',
             },
             ROLE_DASHBOARD_SUPER_USER: {
@@ -1237,15 +1228,15 @@ I18n.translations.en = {
             },
             'Shib-userStatus': {
                 name: 'Userstatus',
-                description: 'Status of this user in SURFconext',
+                description: 'Status of this user in govconext',
             },
             'Shib-accountstatus': {
                 name: 'Accountstatus',
-                description: 'Status of this account in SURFconext',
+                description: 'Status of this account in govconext',
             },
             'name-id': {
                 name: 'Identifier',
-                description: 'Status of this account in SURFconext',
+                description: 'Status of this account in govconext',
             },
             'Shib-voName': {
                 name: 'Virtual Organisation Name',
@@ -1253,19 +1244,19 @@ I18n.translations.en = {
             },
             'Shib-user': {
                 name: 'Identifier',
-                description: 'Status of this account in SURFconext',
+                description: 'Status of this account in govconext',
             },
             'is-member-of': {
                 name: 'Membership',
-                description: 'Membership of Virtual Organizations and SURFconext.',
+                description: 'Membership of Virtual Organizations and govconext.',
             },
             'Shib-surfEckid': {
                 name: 'SURF EDU-K',
                 description: 'Educatieve Content Keten Identifier (ECK ID) is a pseudonymous identifier.',
             },
-            'Shib-surf-autorisaties': {
+            'Shib-govconext-autorisaties': {
                 name: 'Authorizations',
-                description: 'The authorizations from SURF.',
+                description: 'The authorizations from govconext.',
             },
         },
     },
@@ -1278,16 +1269,16 @@ I18n.translations.en = {
     mfa_panel: {
         title: 'MFA',
         subtitle:
-            'With <a href="https://support.surfconext.nl/mfa-nl" target="_blank" rel="noopener noreferrer">MFA</a> you can enforce the MultiFactor Authentication of your own IdP for this service if your IdP supports this.',
+            'With <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/421822465/govSecureID+Levels+of+Assurance+LoA" target="_blank" rel="noopener noreferrer">MFA</a> you can enforce the MultiFactor Authentication of your own IdP for this service if your IdP supports this.',
         subtitle2:
             'You can either choose <span>Generic multi-factor (REFEDS MFA)</span>, an international standard, you can choose <span>Multi-factor on ADFS or Azure AD</span> which is specific for Microsoft products.',
-        subtitle3: 'If your IdP does not support requesting a second factor, then consider using SURFsecureID.',
+        subtitle3: 'If your IdP does not support requesting a second factor, then consider using govSecureID.',
         authn_context_level: 'MFA Setting',
         defaultAuthnContextLevel: 'Do not force MFA at my IdP for this application',
         multipleauthn: 'Multi-factor on ADFS or Azure AD',
-        linked_institution: 'eduID linked institution',
+        linked_institution: 'eduID linked organisation',
         validate_names: 'eduID validated name',
-        validate_names_external: 'eduID validated name by an external (non institutional) source',
+        validate_names_external: 'eduID validated name by an external (non organisational) source',
         affiliation_student: 'eduID require student affiliation',
         mfa: 'Generic multi-factor (REFEDS MFA)',
         transparent_authn_context: 'Transparent Authn context',
@@ -1297,6 +1288,6 @@ I18n.translations.en = {
         mobileonefactorunregistered: 'Mobile one unregistered',
         password: 'Password',
         not_allowed:
-            'You can not change the MFA for this application. Please contact <a href="mailto:support@surfconext.nl">support@surfconext.nl</a> if you want to change the MFA for this application.',
+            'You can not change the MFA for this application. Please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a> if you want to change the MFA for this application.',
     },
 }

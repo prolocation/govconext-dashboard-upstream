@@ -10,7 +10,7 @@ class Facets extends React.Component {
     super(props)
 
     this.state = {
-      hiddenFacets: [],
+      toggledFacets: {},
       downloading: false,
     }
   }
@@ -77,8 +77,13 @@ class Facets extends React.Component {
     )
   }
 
+  isFacetHidden(facet) {
+    // facets marked as collapsed start hidden; the caret toggles them
+    return !!facet.collapsed !== !!this.state.toggledFacets[facet.name]
+  }
+
   renderFacetOptions(facet) {
-    if (!this.state.hiddenFacets[facet.name]) {
+    if (!this.isFacetHidden(facet)) {
       return facet.values.map((value) => {
         return this.renderFacetValue(facet, value)
       })
@@ -89,18 +94,18 @@ class Facets extends React.Component {
   handleFacetToggle(facet) {
     return function (e) {
       stopEvent(e)
-      const hiddenFacets = { ...this.state.hiddenFacets }
-      if (hiddenFacets[facet.name]) {
-        delete hiddenFacets[facet.name]
+      const toggledFacets = { ...this.state.toggledFacets }
+      if (toggledFacets[facet.name]) {
+        delete toggledFacets[facet.name]
       } else {
-        hiddenFacets[facet.name] = true
+        toggledFacets[facet.name] = true
       }
-      this.setState({ hiddenFacets: hiddenFacets })
+      this.setState({ toggledFacets: toggledFacets })
     }.bind(this)
   }
 
   renderDropDownIndicator(facet) {
-    if (this.state.hiddenFacets[facet.name]) {
+    if (this.isFacetHidden(facet)) {
       return <i className="fa fa-caret-down" onClick={this.handleFacetToggle(facet)} />
     }
 

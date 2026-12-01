@@ -9,7 +9,7 @@ class PolicyDetailHelpNl extends React.Component {
 
         <p>
           Autorisatieregels definiëren of een gebruiker toegang heeft tot een bepaalde applicatie. De keuze wordt gemaakt op
-          basis van de attributen die zijn vrijgegeven door de instelling die de gebruiker heeft
+          basis van de attributen die zijn vrijgegeven door de organisatie die de gebruiker heeft
           geauthenticeerd.
         </p>
 
@@ -35,19 +35,19 @@ class PolicyDetailHelpNl extends React.Component {
           worden gevonden.
         </p>
 
-        <h2>Instelling</h2>
+        <h2>Organisatie</h2>
 
         <p>
-          De instelling bepaalt voor welke instelling deze autorisatieregel van toepassing is. De instelling in deze
-          context is de 'Identity Provider' die de gebruiker heeft geauthenticeerd. Je kan 0 of meer instellingen
+          De organisatie bepaalt voor welke organisatie deze autorisatieregel van toepassing is. De organisatie in deze
+          context is de 'Identity Provider' die de gebruiker heeft geauthenticeerd. Je kan 0 of meer organisaties
           koppelen aan een autorisatieregel.
         </p>
         <br />
         <p>
-          Als je het veld Instelling(en) leeg laat (je koppelt dus 0 instellingen), dan kun je alleen een
-          autorisatieregel maken voor applicaties waar jouw instelling eigenaar van is. De regel geldt dan voor alle
-          instellingen die gebruik maken van die applicatie. Als je 1 of meer instellingen selecteert dan kun je een
-          autorisatieregel maken voor alle applicaties die de geselecteerde instelling(en) afnemen.
+          Als je het veld Organisatie(en) leeg laat (je koppelt dus 0 organisaties), dan kun je alleen een
+          autorisatieregel maken voor applicaties waar jouw organisatie eigenaar van is. De regel geldt dan voor alle
+          organisaties die gebruik maken van die applicatie. Als je 1 of meer organisaties selecteert dan kun je een
+          autorisatieregel maken voor alle applicaties die de geselecteerde organisatie(en) afnemen.
         </p>
 
         <h2>Applicatie</h2>
@@ -71,7 +71,7 @@ class PolicyDetailHelpNl extends React.Component {
           applicatie. De attributen worden gematched tegen de attributen van de gebruiker. Meer informatie over attributen
           kan worden gevonden op de{' '}
           <a target="_blank" rel="noopener noreferrer" href={I18n.t('policy_attributes.help_link')}>
-            SURF wiki
+            govroam wiki
           </a>
           .
         </p>

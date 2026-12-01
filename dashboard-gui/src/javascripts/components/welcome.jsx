@@ -32,7 +32,7 @@ class Welcome extends React.Component {
       <div className="mod-welcome">
         <div className="container">
           <a
-            href="https://support.surfconext.nl/idp-help-en"
+            href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/54624259/Identity+Provider+IdP+aansluitproces"
             target="_blank"
             rel="noreferrer noopener"
             className="welcome-text"
