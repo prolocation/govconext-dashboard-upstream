@@ -9,7 +9,7 @@ class PolicyDetailHelpEn extends React.Component {
 
         <p>
           Access policies define when a user is allowed to log in to an application based on the user attributes provided by
-          the Institution and other attribute providers.
+          the Organisation and other attribute providers.
         </p>
 
         <h2>Access</h2>
@@ -34,19 +34,19 @@ class PolicyDetailHelpEn extends React.Component {
           .
         </p>
 
-        <h2>Institution</h2>
+        <h2>Organisation</h2>
 
         <p>
-          The Institution determines for which Institution this policy applies. The Institution in this context is the
-          Identity Provider which authenticated the user. You can link policies to zero or more Institutions
+          The Organisation determines for which Organisation this policy applies. The Organisation in this context is the
+          Identity Provider which authenticated the user. You can link policies to zero or more Organisations
         </p>
 
         <br />
         <p>
-          If you keep the Institution field empty (you select zero Institutions), you can only make authorization
-          policies for application Providers owned by your Institution. The policy will apply to all Institutions connected
+          If you keep the Organisation field empty (you select zero Organisations), you can only make authorization
+          policies for application Providers owned by your Organisation. The policy will apply to all Organisations connected
           to that application. If you select 1 or more Insitutions, your authorization policy can be applied to any application
-          Provider those Institutions are connected to.
+          Provider those Organisations are connected to.
         </p>
 
         <h2>Application</h2>
@@ -66,7 +66,7 @@ class PolicyDetailHelpEn extends React.Component {
           The attributes and their values actually define if a user is granted access to the application or not. For more
           information about attributes see the{' '}
           <a target="_blank" rel="noopener noreferrer" href={I18n.t('policy_attributes.help_link')}>
-            SURF wiki
+            govroam wiki
           </a>
           .
         </p>

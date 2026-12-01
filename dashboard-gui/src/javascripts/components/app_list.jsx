@@ -101,6 +101,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
     if (!connected) {
         facets.push({
             name: I18n.t('facets.static.connection.name'),
+            collapsed: false,
             searchValue: 'connection',
             values: [
                 {
@@ -121,6 +122,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
     }
     facets.push({
         name: I18n.t('facets.static.used_by_idp.name'),
+        collapsed: false,
         searchValue: 'used_by_idp',
         values: [
             {
@@ -141,6 +143,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
     })
     facets.push({
         name: I18n.t('facets.static.authorization_rules.name'),
+        collapsed: false,
         tooltip: I18n.t('facets.static.authorization_rules.tooltip'),
         searchValue: 'authorization_rules',
         values: [
@@ -164,6 +167,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
     })
     facets.push({
         name: I18n.t('facets.static.interfed_source.name'),
+        collapsed: true,
         tooltip: I18n.t('facets.static.interfed_source.tooltip'),
         searchValue: 'interfed_source',
         values: [
@@ -191,6 +195,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
 
     const entityCategoryFacet = {
         name: I18n.t('facets.static.entity_category.name'),
+        collapsed: true,
         tooltip: I18n.t('facets.static.entity_category.tooltip'),
         searchValue: 'entity_category',
         values: [
@@ -265,6 +270,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
 
     const strongAuthenticationFacet = {
         name: I18n.t('facets.static.strong_authentication.name'),
+        collapsed: false,
         tooltip: I18n.t('facets.static.strong_authentication.tooltip'),
         searchValue: 'strong_authentication',
         values: currentUser.loaLevels
@@ -310,6 +316,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
         ]
         facets.push({
             name: I18n.t('facets.static.mfa.name'),
+            collapsed: false,
             tooltip: I18n.t('facets.static.mfa.tooltip'),
             searchValue: 'mfa',
             values: [
@@ -356,6 +363,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
 
     const attributeFacet = {
         name: I18n.t('facets.static.arp.name'),
+        collapsed: true,
         tooltip: I18n.t('facets.static.arp.tooltip'),
         searchValue: 'attributes',
         values: arpAttributes
@@ -393,6 +401,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
     facets.push(attributeFacet)
     const typeConsentFacet = {
         name: I18n.t('facets.static.type_consent.name'),
+        collapsed: false,
         tooltip: I18n.t('facets.static.type_consent.tooltip'),
         searchValue: 'type_consent',
         values: consentTypes.map((t) => ({
@@ -424,6 +433,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
     if (currentUser.superUser) {
         facets.push({
             name: I18n.t('facets.static.attribute_manipulation.name'),
+            collapsed: false,
             searchValue: 'manipulation_notes',
             values: [
                 {
@@ -455,6 +465,7 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
     }
 
     const preparedRemoteFacets = remoteFacets.map((facet) => {
+        facet.collapsed = facet.searchValue === 'type_of_service'
         facet.values = facet.values.map((value) => {
             value.count = (apps) =>
                 apps.filter((app) => {

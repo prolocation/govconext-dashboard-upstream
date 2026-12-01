@@ -2,7 +2,6 @@ package dashboard.domain;
 
 public enum LicenseStatus {
 
-    HAS_LICENSE_SURFMARKET("Yes, with SURFmarket"),
     HAS_LICENSE_SP("Yes, with service provider"),
     NOT_NEEDED("Not needed"),
     UNKNOWN("Unknown");
@@ -22,8 +21,6 @@ public enum LicenseStatus {
                 return HAS_LICENSE_SP;
             case "license_not_required":
                 return NOT_NEEDED;
-            case "license_available_through_surfmarket":
-                return HAS_LICENSE_SURFMARKET;
             default:
                 return UNKNOWN;
         }

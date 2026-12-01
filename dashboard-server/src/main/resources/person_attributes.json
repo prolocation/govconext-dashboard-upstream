@@ -5,7 +5,7 @@
       "en": "UID"
     },
     "Description": {
-      "nl": "jouw unieke gebruikersnaam binnen jouw instelling",
+      "nl": "jouw unieke gebruikersnaam binnen jouw organisatie",
       "en": "your unique username within your organization"
     }
   },
@@ -55,7 +55,7 @@
       "en": "E-mailaddress"
     },
     "Description": {
-      "nl": "jouw e-mailadres zoals bekend binnen jouw instelling",
+      "nl": "jouw e-mailadres zoals bekend binnen jouw organisatie",
       "en": "your e-mailaddress as known within your organization"
     }
   },
@@ -75,7 +75,7 @@
       "en": "Relation"
     },
     "Description": {
-      "nl": "geeft de relatie aan tussen jou en jouw instelling",
+      "nl": "geeft de relatie aan tussen jou en jouw organisatie",
       "en": "relation between your and your organization"
     }
   },
@@ -85,7 +85,7 @@
       "en": "Entitlement"
     },
     "Description": {
-      "nl": "rechtaanduiding; URI (URL of URN) dat een recht op iets aangeeft; wordt bepaald door een contract tussen applicatieaanbieder en instelling",
+      "nl": "rechtaanduiding; URI (URL of URN) dat een recht op iets aangeeft; wordt bepaald door een contract tussen applicatieaanbieder en organisatie",
       "en": "entitlement which decides upon your authorization within the application"
     }
   },
@@ -95,7 +95,7 @@
       "en": "Net-ID"
     },
     "Description": {
-      "nl": "jouw unieke gebruikersnaam binnen jouw instelling aangevuld met \"@instellingsnaam.nl\"",
+      "nl": "jouw unieke gebruikersnaam binnen jouw organisatie aangevuld met \"@organisatienaam.nl\"",
       "en": "your unique username within your organization augmented with \"@organizationname.nl\""
     }
   },
@@ -131,11 +131,11 @@
   },
   "urn:mace:surffederatie.nl:attribute-def:nlEduPersonHomeOrganization": {
     "Name": {
-      "nl": "Weergavenaam van de Instelling",
+      "nl": "Weergavenaam van de Organisatie",
       "en": "Display name of Organization"
     },
     "Description": {
-      "nl": "weergavenaam van de instelling",
+      "nl": "weergavenaam van de organisatie",
       "en": "display name of the organization"
     }
   },
@@ -181,11 +181,11 @@
   },
   "urn:mace:surffederatie_nl:attribute-def:nlEduPersonHomeOrganization": {
     "Name": {
-      "nl": "Weergavenaam van de Instelling",
+      "nl": "Weergavenaam van de Organisatie",
       "en": "Display name of Organization"
     },
     "Description": {
-      "nl": "weergavenaam van de instelling",
+      "nl": "weergavenaam van de organisatie",
       "en": "display name of the organization"
     }
   },

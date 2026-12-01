@@ -7,7 +7,6 @@ import { AppShape } from '../shapes'
 class LicenseInfo extends React.Component {
   render() {
     switch (this.props.app.licenseStatus) {
-      case 'HAS_LICENSE_SURFMARKET':
       case 'HAS_LICENSE_SP':
         return this.renderHasLicense()
       case 'NO_LICENSE':
@@ -30,10 +29,7 @@ class LicenseInfo extends React.Component {
   }
 
   renderHasLicense() {
-    const licenseStatus =
-      this.props.app.licenseStatus === 'HAS_LICENSE_SURFMARKET'
-        ? I18n.t('license_info.has_license_surfmarket')
-        : I18n.t('license_info.has_license_sp')
+    const licenseStatus = I18n.t('license_info.has_license_sp')
     const license = this.props.app.license
     const licenseInfo =
       license && license.endDate

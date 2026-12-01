@@ -9,7 +9,7 @@ class PolicyDetailHelpPt extends React.Component {
 
         <p>
           Uma política de acesso define quando um utilizador tem ou não autorização para aceder a um Serviço com base
-          nos atributos do utilizador fornecidos pela Instituição e por outros fornecedores de atributos.
+          nos atributos do utilizador fornecidos pela Organização e por outros fornecedores de atributos.
         </p>
 
         <h2>Acesso</h2>
@@ -34,19 +34,19 @@ class PolicyDetailHelpPt extends React.Component {
           mais informações sobre as implicações ao Negar um acesso.
         </p>
 
-        <h2>Instituição</h2>
+        <h2>Organização</h2>
 
         <p>
-          A Instituição determina a que Instituição esta política se aplica. A Instituição neste contexto é o Fornecedor
-          de Identidade que autenticou o utilizador. As políticas podem ser ligadas a nenhuma Instituição ou a várias
+          A Organização determina a que Organização esta política se aplica. A Organização neste contexto é o Fornecedor
+          de Identidade que autenticou o utilizador. As políticas podem ser ligadas a nenhuma Organização ou a várias
         </p>
 
         <br />
         <p>
-          Se mantiver o campo Instituição vazio (não selecionar nenhuma Instituição), poderá apenas efetuar Autorização
-          de políticas a Fornecedores de Serviço que pertençam à sua Instituição ligados a este serviço. Se forem
-          selecionadas 1 ou mais Instituições, a sua política de autorização poderá ser aplicada a qualquer fornecedor
-          de Serviço ou a qualquer Instituição que esteja ligada.
+          Se mantiver o campo Organização vazio (não selecionar nenhuma Organização), poderá apenas efetuar Autorização
+          de políticas a Fornecedores de Serviço que pertençam à sua Organização ligados a este serviço. Se forem
+          selecionadas 1 ou mais Organizações, a sua política de autorização poderá ser aplicada a qualquer fornecedor
+          de Serviço ou a qualquer Organização que esteja ligada.
         </p>
 
         <h2>Serviço</h2>
@@ -66,7 +66,7 @@ class PolicyDetailHelpPt extends React.Component {
           Os atributos e os seus valores na verdade é que definem se é permitido ou não o acesso a um utilizador. Para
           mais informações sobre atributos aceda a{' '}
           <a target="_blank" rel="noopener noreferrer" href={I18n.t('policy_attributes.help_link')}>
-            SURF wiki
+            govroam wiki
           </a>
           .
         </p>

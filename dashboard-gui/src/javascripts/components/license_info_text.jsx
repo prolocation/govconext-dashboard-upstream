@@ -13,8 +13,6 @@ export default function LicenseInfoText({ app }) {
         return I18n.t('license_info.no_license_needed')
       case 'UNKNOWN':
         return I18n.t('license_info.unknown_license')
-      case 'HAS_LICENSE_SURFMARKET':
-        return I18n.t('license_info.has_license')
       case 'HAS_LICENSE_SP':
         return I18n.t('license_info.has_license')
     }
@@ -24,8 +22,6 @@ export default function LicenseInfoText({ app }) {
     switch (app.licenseStatus) {
       case 'NO_LICENSE':
         return I18n.t('license_info_panel.no_license_description_html')
-      case 'HAS_LICENSE_SURFMARKET':
-        return I18n.t('license_info_panel.has_license_surfmarket_html')
       case 'HAS_LICENSE_SP':
         return app.serviceUrl
           ? I18n.t('license_info_panel.has_license_sp_html', {
