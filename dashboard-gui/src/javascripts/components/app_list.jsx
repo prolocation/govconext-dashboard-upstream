@@ -463,6 +463,10 @@ export default function AppList({apps, currentUser, facets: remoteFacets, connec
                 facet.name !== I18n.t('facets.static.authorization_rules.name')
         )
     }
+    // govroam: hide the Federation source and eduGAIN Entity Category filters
+    facets = facets.filter(
+        (facet) => facet.searchValue !== 'interfed_source' && facet.searchValue !== 'entity_category'
+    )
 
     const preparedRemoteFacets = remoteFacets.map((facet) => {
         facet.collapsed = facet.searchValue === 'type_of_service'
