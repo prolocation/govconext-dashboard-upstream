@@ -75,7 +75,7 @@ class PolicyDetailHelpEn extends React.Component {
 
         <p>
           Special care must be taken when you choose <em>urn:collab:group:surfteams.nl</em> as a required attribute. The
-          value must be the fully qualified group name where the user is a member of, as displayed in SURFconext Teams.
+          value must be the fully qualified group name where the user is a member of, as displayed in govConext Teams.
         </p>
       </div>
     )

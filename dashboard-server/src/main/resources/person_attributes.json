@@ -245,8 +245,8 @@
       "en": "Accountstatus"
     },
     "Description": {
-      "nl": "Status van deze account in de SURFfederatie",
-      "en": "Status of this account in the SURFfederation"
+      "nl": "Status van deze account in govConext",
+      "en": "Status of this account in govConext"
     }
   },
   "urn:oid:1.3.6.1.4.1.5923.1.1.1.1": {
@@ -255,8 +255,8 @@
       "en": "Accountstatus"
     },
     "Description": {
-      "nl": "Status van deze account in de SURFfederatie",
-      "en": "Status of this account in the SURFfederation"
+      "nl": "Status van deze account in govConext",
+      "en": "Status of this account in govConext"
     }
   },
   "nameid": {
@@ -265,8 +265,8 @@
       "en": "Identifier"
     },
     "Description": {
-      "nl": "Status van deze account in de SURFfederatie",
-      "en": "Status of this account in the SURFfederation"
+      "nl": "Status van deze account in govConext",
+      "en": "Status of this account in govConext"
     }
   },
   "urn:oid:1.3.6.1.4.1.1076.20.100.10.10.2": {
@@ -285,8 +285,8 @@
       "en": "Identifier"
     },
     "Description": {
-      "nl": "Status van deze account in de SURFfederatie",
-      "en": "Status of this account in the SURFfederation"
+      "nl": "Status van deze account in govConext",
+      "en": "Status of this account in govConext"
     }
   },
   "urn:oid:1.3.6.1.4.1.5923.1.1.1.10": {
@@ -295,8 +295,8 @@
       "en": "Identifier"
     },
     "Description": {
-      "nl": "Status van deze account in de SURFfederatie",
-      "en": "Status of this account in the SURFfederation"
+      "nl": "Status van deze account in govConext",
+      "en": "Status of this account in govConext"
     }
   },
   "urn:nl.surfconext.licenseInfo": {
@@ -315,8 +315,8 @@
       "en": "Membership"
     },
     "Description": {
-      "nl": "Lidmaatschap van virtuele organisaties en de SURFfederatie",
-      "en": "Membership of Virtual Organizations and the SURFfederation."
+      "nl": "Lidmaatschap van virtuele organisaties en govConext",
+      "en": "Membership of Virtual Organizations and govConext."
     }
   }
 }

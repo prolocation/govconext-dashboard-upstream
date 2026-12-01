@@ -53,8 +53,8 @@ public class MailBox {
 
         Map<String, Object> variables = new HashMap<>();
         String title = inviteRequest.isConnectionRequest() ?
-                "Uitnodiging voor een nieuwe govconext-koppeling" :
-                "Verzoek voor  het verwijderen van een govconext-koppeling";
+                "Uitnodiging voor een nieuwe govConext-koppeling" :
+                "Verzoek voor  het verwijderen van een govConext-koppeling";
         variables.put("title", title);
         variables.put("inviteRequest", inviteRequest);
         variables.put("action", action);
@@ -65,8 +65,8 @@ public class MailBox {
         String templateName = inviteRequest.isConnectionRequest() ?  "invite_request_nl.html" : "invite_disconnect_request_nl.html";
         String html = this.mailTemplate(templateName, variables);
         String subjectPart = inviteRequest.isConnectionRequest() ?
-                "Uitnodiging voor een nieuwe govconext-koppeling met %s (ticket %s)":
-                "Verzoek voor het verbreken van een bestaande govconext-koppeling met %s (ticket %s)";
+                "Uitnodiging voor een nieuwe govConext-koppeling met %s (ticket %s)":
+                "Verzoek voor het verbreken van een bestaande govConext-koppeling met %s (ticket %s)";
         String subject = String.format(subjectPart, inviteRequest.getSpName(), jiraKey);
         sendMail(html, subject, to, cc, true, emailFrom);
 
@@ -106,7 +106,7 @@ public class MailBox {
     public void sendInviteMailReminder(Action action, String comments) {
         String jiraKey = action.getJiraKey();
         Map<String, Object> variables = new HashMap<>();
-        variables.put("title", "Herinnering voor de uitnodiging voor een nieuwe govconext-koppeling");
+        variables.put("title", "Herinnering voor de uitnodiging voor een nieuwe govConext-koppeling");
         variables.put("action", action);
         if (StringUtils.hasText(comments)) {
             variables.put("comments", HtmlUtils.htmlEscape(comments).replaceAll("\n", "<br/>"));
@@ -116,14 +116,14 @@ public class MailBox {
         variables.put("metaDataType", !StringUtils.hasText(action.getTypeMetaData()) ? EntityType.saml20_sp.name() : action.getTypeMetaData());
         List<String> emails = Stream.of(action.getEmailTo().split(",")).map(String::trim).collect(toList());
         String html = this.mailTemplate("resend_invite_request_nl.html", variables);
-        String subject = String.format("Uitnodiging voor een nieuwe govconext-koppeling met %s (ticket %s)", action.getSpName(), jiraKey);
+        String subject = String.format("Uitnodiging voor een nieuwe govConext-koppeling met %s (ticket %s)", action.getSpName(), jiraKey);
         sendMail(html, subject, emails, Collections.emptyList(), true, emailFrom);
     }
 
     public void sendDashboardConnectWithoutInteractionEmail(List<String> emails, String idpName, String spName, String spEntityID, String type, String comments, String emailContactPerson) {
-        String emailSubject = "Nieuwe govconext-koppeling";
+        String emailSubject = "Nieuwe govConext-koppeling";
         Map<String, Object> variables = new HashMap<>();
-        variables.put("title", "Nieuwe govconext-koppeling");
+        variables.put("title", "Nieuwe govConext-koppeling");
         variables.put("idpName", idpName);
         variables.put("spName", spName);
         variables.put("spEntityID", spEntityID);

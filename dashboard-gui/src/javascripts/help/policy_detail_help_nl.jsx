@@ -80,7 +80,7 @@ class PolicyDetailHelpNl extends React.Component {
 
         <p>
           Let op als je het attribuut <em>urn:collab:group:surfteams.nl</em> kiest. De waarde(s) van dit attribuut
-          moeten de geldige en volledige ID zijn van een groep zoals weergegeven in SURFconext Teams.
+          moeten de geldige en volledige ID zijn van een groep zoals weergegeven in govConext Teams.
         </p>
       </div>
     )

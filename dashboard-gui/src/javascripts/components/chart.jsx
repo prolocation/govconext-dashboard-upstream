@@ -27,7 +27,7 @@ const navigation = () => ({
 const exporting = () => ({
   enabled: true,
   allowHTML: true,
-  filename: 'SURFconext logins',
+  filename: 'govConext logins',
   buttons: {
     contextButton: {
       symbolStroke: '#0062B0',
