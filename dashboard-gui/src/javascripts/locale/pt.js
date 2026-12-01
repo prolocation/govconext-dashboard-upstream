@@ -40,7 +40,7 @@ I18n.translations.pt = {
         loginRequired: 'Please log in for more information',
         super_user_switch: 'Trocar Identidade',
         welcome_txt:
-            "Bem-vindo ao painel SURFconext. Nesta página, você vê quais serviços estão conectados ao SURFconext: se sua organização permitir, você poderá acessar esses serviços usando sua conta institucional. Se você fizer login neste painel (canto superior direito), mostraremos os dados personalizados para sua organização. Mais informações sobre este painel? Clique em 'Ajuda' no canto superior direito da tela.",
+            "Bem-vindo ao painel govConext. Nesta página, você vê quais serviços estão conectados ao govConext: se sua organização permitir, você poderá acessar esses serviços usando sua conta institucional. Se você fizer login neste painel (canto superior direito), mostraremos os dados personalizados para sua organização. Mais informações sobre este painel? Clique em 'Ajuda' no canto superior direito da tela.",
     },
     forms: {
         required: '{{name}} is a required field',
@@ -115,9 +115,9 @@ I18n.translations.pt = {
             },
             interfed_source: {
                 tooltip:
-                    'Alguns serviços disponíveis através da SURFconext são fornecidos através de outras federações que não a SURFconext. Aqui pode filtrar por federação.',
+                    'Alguns serviços disponíveis através da govConext são fornecidos através de outras federações que não a govConext. Aqui pode filtrar por federação.',
                 name: 'Federação de origem',
-                surfconext: 'SURFconext',
+                surfconext: 'govConext',
                 edugain: 'eduGAIN',
                 entree: 'Entrada',
             },
@@ -247,7 +247,7 @@ I18n.translations.pt = {
             search: 'Pesquisar',
             search_hint: 'Filtrar por nome',
             add_services_hint:
-                'Não foi encontrado o serviço que procura? Recorra ao endereço <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/55345153/Service+Provider+SP+aansluitproces" target="_blank" rel="noopener noreferrer">SSO using govconext</a> e indique-nos qual o serviço que pretende utilizar. Com isto, o acesso ao serviço será realizado com a sua conta institucional, sendo mais seguro e eficiente para todas as partes envolvidas. Desta forma torna o serviço ainda mais atraente para outras organizações, dentro e fora dos Países Baixos. É aconselhado que seja feita uma reflecção sobre o tema e que seja enviado um email para ondersteuning@govroam.nl a solicitar um contato para que seja discutida a ligação do serviço.',
+                'Não foi encontrado o serviço que procura? Recorra ao endereço <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/55345153/Service+Provider+SP+aansluitproces" target="_blank" rel="noopener noreferrer">SSO using govConext</a> e indique-nos qual o serviço que pretende utilizar. Com isto, o acesso ao serviço será realizado com a sua conta institucional, sendo mais seguro e eficiente para todas as partes envolvidas. Desta forma torna o serviço ainda mais atraente para outras organizações, dentro e fora dos Países Baixos. É aconselhado que seja feita uma reflecção sobre o tema e que seja enviado um email para ondersteuning@govroam.nl a solicitar um contato para que seja discutida a ligação do serviço.',
         },
         // TODO: translate
         settings: {
@@ -268,7 +268,7 @@ I18n.translations.pt = {
         support: 'Página de suporte',
         login: 'Página de entrada',
         registration_info_html:
-            'Este fornecedor de serviço está disponivel na SURFconext através do <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">eduGAIN</a>. O Fornecedor de Serviço é registado através da seguinte federação: <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{url}}</a>.',
+            'Este fornecedor de serviço está disponivel na govConext através do <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">eduGAIN</a>. O Fornecedor de Serviço é registado através da seguinte federação: <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{url}}</a>.',
         registration_policy: 'Política de registo',
         privacy_statement: 'Política de Privacidade',
         metadata_link: 'Metadata',
@@ -307,7 +307,7 @@ I18n.translations.pt = {
         entityID: 'Entity ID',
         rpClientID: 'Client ID',
         wiki_info_html:
-            'Informações extras estão disponíveis para este serviço na SURFconext <a href="{{link}}" target="_blank" rel="noopener noreferrer">wiki</a>.',
+            'Informações extras estão disponíveis para este serviço na govConext <a href="{{link}}" target="_blank" rel="noopener noreferrer">wiki</a>.',
         no_description: 'A descrição deste serviço não está disponível.',
         description: 'Descrição',
         has_connection: 'Ligações ativas',
@@ -338,14 +338,14 @@ I18n.translations.pt = {
         },
         aansluitovereenkomst: 'Protocolo de Adesão',
         aansluitovereenkomstRefused:
-            '{{organisation}} recusou-se a assinar \'Protocolo de adesão à SURFconext\' com a SURF. Leia mais sobre esta política em <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">govroam wiki</a>.',
+            '{{organisation}} recusou-se a assinar \'Protocolo de adesão à govConext\' com a govroam. Leia mais sobre esta política em <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">govroam wiki</a>.',
         vendorInfo: 'This service is offered by {{organisation}}.',
         privacyInformation: 'Informação de privacidade',
         privacyInformationInfo: '{{organisation}} não disponibilizou informação de privacidade.',
         contractualBase: {
             na: 'No info on contractual basis available: for any questions, please contact ondersteuning@govroam.nl.',
-            ao: '{{organisation}} has signed the SURFconext connection agreement.',
-            ix: 'Service offered by SURFconext member organisation.',
+            ao: '{{organisation}} has signed the govConext connection agreement.',
+            ix: 'Service offered by govConext member organisation.',
             'r&s+coco':
                 'eduGAIN service agreed to de Data Protection Code of Conduct and belongs to the Research & Scholarship category.',
             entree: 'Member of the Kennisnet Entree-federation.',
@@ -359,7 +359,7 @@ I18n.translations.pt = {
             noarp: "Não existe uma 'Política de Atributos' específica. Todos os atributos são enviados.",
             noattr: 'Não são enviados atributos para {{name}}.',
             manipulation:
-                "Para este serviço existe efetivamente um 'script de manipulação de atributos'. A SURFconext executa o script para cada utilizador autenticado antes de enviar os atributos para o serviço. Para que possa compreender qual a informação a ser enviada, consulte em baixo uma descrição sobre o tratamento realizado pelo script:",
+                "Para este serviço existe efetivamente um 'script de manipulação de atributos'. A govConext executa o script para cada utilizador autenticado antes de enviar os atributos para o serviço. Para que possa compreender qual a informação a ser enviada, consulte em baixo uma descrição sobre o tratamento realizado pelo script:",
             manipulationNotes: ' The attribute manipulation perfoms the following actions:',
             resourceServers:
                 'This Service is connected to Resource Servers and therefore all the attributes released are also accessible to the following Resource Servers:',
@@ -380,25 +380,25 @@ I18n.translations.pt = {
         persistentMotivation: 'Primary identifier of the user',
         sources: {
             idp: 'Your IdP',
-            surf: 'SURFconext',
-            voot: 'SURFconext Teams',
-            invite: 'SURFconext Invite',
+            surf: 'govConext',
+            voot: 'govConext Teams',
+            invite: 'govConext Invite',
             eduid: 'eduID',
-            sab: 'SURF Autorisation Management',
+            sab: 'govroam Autorisation Management',
             ala: 'Your IdP',
             pseudo_email: 'Your IdP',
-            manage: 'SURFconext',
+            manage: 'govConext',
             sabrest: 'SAB',
         },
         sourceTooltip:
             "Which authority supplies the values for this attribute. Your IdP only needs to provide the items marked with 'Your IdP'.",
         no_attribute_value: '<não foi recebido nenhum valor>',
-        attribute_value_generated: '<é gerado pelo SURFconext>',
+        attribute_value_generated: '<é gerado pelo govConext>',
         filterInfo:
-            'Para minimizar os dados a transmitir da insituição para o serviço, a SURFconext por vezes filtra os valores dos atributos.',
+            'Para minimizar os dados a transmitir da insituição para o serviço, a govConext por vezes filtra os valores dos atributos.',
         warning: 'Observações:',
         nameIdInfo:
-            "The user’s identity is transmitted as a NameID element with the type '%{type}' - <a href='https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/57245721/SAML+attributen' target='_blank'>generated by govconext</a>",
+            "The user’s identity is transmitted as a NameID element with the type '%{type}' - <a href='https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/57245721/SAML+attributen' target='_blank'>generated by govConext</a>",
         attributes: {
             'urn:oasis:names:tc:SAML:1.1:nameid-format:unspecified': 'Unique identifier',
             'urn:mace:dir:attribute-def:eduPersonTargetedID': 'Persitente identifier',
@@ -440,7 +440,7 @@ I18n.translations.pt = {
         subtitle: 'As seguintes organizações estão ligadas a {{name}}.',
         subtitle_none: 'Não existem organizações ligadas a {{name}}.',
         subtitle_single_tenant:
-            'Quando pretendeder saber quais as organizações a usar {{name}} através da SURFconext, envie um email para suporte@rctsaai.pt.',
+            'Quando pretendeder saber quais as organizações a usar {{name}} através da govConext, envie um email para suporte@rctsaai.pt.',
         institution: 'Organização',
     },
     sirtfi_panel: {
@@ -460,7 +460,7 @@ I18n.translations.pt = {
     privacy_panel: {
         title: 'Informação de Privacidade',
         subtitle:
-            'A SURF fornece aos novos Serviços a oportunidade de partilhar informação sobre as suas politícas de RGPD. Se disponível, encontra-se abaixo. Para qualquer informação em falta, contacte o fornecedor.',
+            'A govroam fornece aos novos Serviços a oportunidade de partilhar informação sobre as suas politícas de RGPD. Se disponível, encontra-se abaixo. Para qualquer informação em falta, contacte o fornecedor.',
         subtitle2: 'O fornecedor do serviço {{name}} forneceu a seguinte informação (caso existam):',
         question: 'Questão',
         answer: 'Resposta',
@@ -475,7 +475,7 @@ I18n.translations.pt = {
         noInformation: 'Não foi fornecida informação pelo fornecedor',
         dpaTypeEnum: {
             dpa_not_applicable: 'The service is not a processor according to GDPR',
-            dpa_in_surf_agreement: 'Agreements are dealt with through SURF',
+            dpa_in_surf_agreement: 'Agreements are dealt with through govroam',
             dpa_model_surf: 'We are open to signing the govroam model contract/we have signed the govroam model contract',
             dpa_supplied_by_service: "We have arranged the  company's data processing agreement",
             other: 'Other',
@@ -506,7 +506,7 @@ I18n.translations.pt = {
         save: 'Guardar alterações',
         request: 'Request change',
         loa_level: 'govSecureID Level of Assurance (LoA)',
-        defaultLoa: 'LoA 1: Password authentication through SURFconext at the users home IdP',
+        defaultLoa: 'LoA 1: Password authentication through govConext at the users home IdP',
         loa1_5: 'LoA 1.5 (see the wiki for more info)',
         loa2: 'LoA 2 (see the wiki for more info)',
         loa3: 'LoA 3 (see the wiki for more info)',
@@ -537,7 +537,7 @@ I18n.translations.pt = {
         checklist: 'Finalize a lista de verificações antes de activar a ligação:',
         processing_agreements:
             'Verifique se a sua organização necessita de um <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">contrato de adesão</a> para este serviço, se sim, se o mesmo já está assinado.',
-        comments_description: 'Comentários serão enviados à SURFconext.',
+        comments_description: 'Comentários serão enviados à govConext.',
         comments_placeholder: 'Adicione aqui os seus comentários...',
         comments_title: 'Comentários adicionais?',
         automatic_connect: 'Activate connection immediately', // TODO: translate
@@ -568,7 +568,7 @@ I18n.translations.pt = {
         done_without_interaction_subtitle: 'You can make use of it now.', // TODO: check text. translate if text is sufficient
         forward_permission: {
             after: ' para {{app}}.',
-            before: 'SURFnet tem permissões para encaminhar ',
+            before: 'govroam tem permissões para encaminhar ',
         },
         info_connection_without_interaction:
             'This service provider allows organisations to connect immediately. There is no need to wait for this request to be processed, you can use the service right away!', // TODO: translate
@@ -596,11 +596,11 @@ I18n.translations.pt = {
         },
         read: 'Ler o',
         single_tenant_service_warning:
-            "Pedidos para ativar serviços 'single tenant' podem levar mais tempo a ser processados. A SURFnet entrará em contato para discutir o processo de ativação após receber a sua solicitação.",
+            "Pedidos para ativar serviços 'single tenant' podem levar mais tempo a ser processados. A govroam entrará em contato para discutir o processo de ativação após receber a sua solicitação.",
         terms_title: 'Ao solicitar uma ativação está a aceitar os termos e condições',
         wiki: 'wiki para este serviço',
         aansluitovereenkomst_accept:
-            "Certifico que concordo com a ligação a um serviço que não tenha assinado o 'SURFconext aansluitovereenkomst'.",
+            "Certifico que concordo com a ligação a um serviço que não tenha assinado o 'govConext aansluitovereenkomst'.",
         not_published_in_edugain_idp: 'serviço eduGAIN',
         not_published_in_edugain_idp_info:
             "O serviço {{name}} não pode ser ligado porque a sua organização não está no eduGAIN. Para aderir ao eduGAIN, por favor seleccione a opção 'Publicar no eduGAIN' na tab 'A minha Organização' e faça um pedido de alteração.",
@@ -685,7 +685,7 @@ I18n.translations.pt = {
     footer: {
         tips_or_info: 'Precisa de dicas ou informações?',
         help_html:
-            '<a href="https://wikurfnet.nl/display/surfconextdev/Beschikbare+diensten+activeren#Beschikbaredienstenactiveren-HandleidingSURFconextDashboard" target="_blank" rel="noopener noreferrer">Ajuda</a>',
+            '<a href="https://www.govroam.nl" target="_blank" rel="noopener noreferrer">Ajuda</a>',
         surf_html: '<a href="https://www.govroam.nl" target="_blank" rel="noopener noreferrer">govroam</a>',
         terms_html:
             '<a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">Termos do Serviço</a>',
@@ -708,8 +708,8 @@ I18n.translations.pt = {
             "Esta secção contém várias configurações da sua organização e de Fornecedores de Serviço(s) fornecidos à RCTSaai através da sua organização.Estas configurações são utilizadas na RCTSaai, por exemplo na página Where Are You From. Se pretende alterar informação, clique em 'Criar pedido de alteração'.",
         settings_text_viewer:
             'Esta secção contém várias configurações da sua organização e de Fornecedores de Serviço(s) fornecidos à RCTSaai através da sua organização.Estas configurações são utilizadas na RCTSaai, por exemplo na página de onde é.',
-        SURFconextverantwoordelijke: 'SURFconext owner',
-        SURFconextbeheerder: 'SURFconext maintainer',
+        SURFconextverantwoordelijke: 'govConext owner',
+        SURFconextbeheerder: 'govConext maintainer',
         'Dashboard supergebruiker': 'Dashboard Super Utilizador',
         services_title: 'Serviços fornecidos pela sua organização:',
         services_title_none: 'Nenhum',
@@ -820,8 +820,8 @@ I18n.translations.pt = {
                 title: 'Administrativo',
                 display: 'Administrativo',
                 tooltip:
-                    "The administrative contact person of the IdP. This tends to be the person filling the role of 'SURFconext-verantwoordelijke'", // TODO: translate
-                alttooltip: "suggestion: person with the role 'SURFconext-verantwoordelijke'", // TODO: translate
+                    "The administrative contact person of the IdP. This tends to be the person filling the role of 'govConext-verantwoordelijke'", // TODO: translate
+                alttooltip: "suggestion: person with the role 'govConext-verantwoordelijke'", // TODO: translate
             },
             other: {
                 title: 'Other:<br>',
@@ -845,7 +845,7 @@ I18n.translations.pt = {
         },
         edit_message: 'Pode editar os seguintes campos.',
         save: 'Criar pedido de alteração',
-        change_request_created: 'Pedido de alteração enviado para a SURFnet SURFconext-team.',
+        change_request_created: 'Pedido de alteração enviado para a govroam govConext-team.',
         no_change_request_created: 'Não foi criado pedido de alteração já que não existem alterações.',
         change_request_failed: 'Falha ao criar o seu pedido de alteração.',
         comments: 'Comentários',
@@ -857,7 +857,7 @@ I18n.translations.pt = {
         flash_created: 'criada',
         flash_deleted: 'removida',
         flash_first:
-            'Esta é a primeira política de autorização para este serviço. Antes de ficar ativo, a equipa SURFconext tem de realizar alterações de configuração manualmente. Foi enviada uma notificação para a equipa SURFconext. Em breve será contactado.',
+            'Esta é a primeira política de autorização para este serviço. Antes de ficar ativo, a equipa govConext tem de realizar alterações de configuração manualmente. Foi enviada uma notificação para a equipa govConext. Em breve será contactado.',
         flash_updated: 'atualizado',
         new_policy: 'Nova Política de Autorização',
         no_policies: 'There are no policies for this service.',
@@ -1126,7 +1126,7 @@ I18n.translations.pt = {
     profile: {
         title: 'Perfil',
         sub_title:
-            'Os seguintes dados de perfil foram fornecidos pela sua organização. Esta informação assim como os grupos a que pertence (ex.:SURFteams) serão registados na SURFconext e partilhados com os serviços utilizados através da RCTSaai.',
+            'Os seguintes dados de perfil foram fornecidos pela sua organização. Esta informação assim como os grupos a que pertence (ex.:govConext Teams) serão registados na govConext e partilhados com os serviços utilizados através da RCTSaai.',
         my_attributes: 'Os meus atributos',
         attribute: 'Atributos',
         value: 'Valores',
@@ -1136,11 +1136,11 @@ I18n.translations.pt = {
         role_description: 'Descrição',
         roles: {
             ROLE_DASHBOARD_ADMIN: {
-                name: 'SURFconext Administrador',
+                name: 'govConext Administrador',
                 description: 'Está autorizado pela sua organização a realizar a gestão de ligações a serviços',
             },
             ROLE_DASHBOARD_VIEWER: {
-                name: 'SURFconext Suporte',
+                name: 'govConext Suporte',
                 description: 'Está autorizado pela sua organização a visualizar a informação sobre serviços',
             },
             ROLE_DASHBOARD_MEMBER: {
@@ -1236,15 +1236,15 @@ I18n.translations.pt = {
             },
             'Shib-userStatus': {
                 name: 'Estado do Utilizador',
-                description: 'Estado do utilizador na SURFconext',
+                description: 'Estado do utilizador na govConext',
             },
             'Shib-accountstatus': {
                 name: 'Estado da Conta',
-                description: 'Estado da conta na SURFconext',
+                description: 'Estado da conta na govConext',
             },
             'name-id': {
                 name: 'Identificador',
-                description: 'Identificador da conta na SURFconext',
+                description: 'Identificador da conta na govConext',
             },
             'Shib-voName': {
                 name: 'Nome da Organização Virtual',
@@ -1252,11 +1252,11 @@ I18n.translations.pt = {
             },
             'Shib-user': {
                 name: 'Identificador',
-                description: 'Identificador da conta na SURFconext',
+                description: 'Identificador da conta na govConext',
             },
             'is-member-of': {
                 name: 'Membro',
-                description: 'Membro da Organização Virtual e SURFConext.',
+                description: 'Membro da Organização Virtual e govConext.',
             },
             'Shib-surfEckid': {
                 name: 'SURF EDU-K',
@@ -1264,7 +1264,7 @@ I18n.translations.pt = {
             },
             'Shib-govconext-autorisaties': {
                 name: 'Authorizations',
-                description: 'The authorizations from govconext.',
+                description: 'The authorizations from govConext.',
             },
         },
     },

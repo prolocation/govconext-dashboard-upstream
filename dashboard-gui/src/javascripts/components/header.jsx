@@ -49,7 +49,7 @@ class Header extends React.Component {
         <div className="container">
           <div className="header-content">
             <Link to="/" className="logo-container">
-              <img src={surfLogo} alt="govconext" />
+              <img src={surfLogo} alt="govConext" />
               <span className="conext"></span>
               <span className="idp-dashboard">IdP Dashboard</span>
             </Link>

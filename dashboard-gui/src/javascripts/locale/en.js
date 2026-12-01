@@ -40,7 +40,7 @@ I18n.translations.en = {
         loginRequired: 'Please log in for more information',
         super_user_switch: 'Switch identity',
         welcome_txt:
-            'Here you will find all the applications connected to SURFconext. Log in for information tailored to your organisation.',
+            'Here you will find all the applications connected to govConext. Log in for information tailored to your organisation.',
     },
     forms: {
         required: '{{name}} is a required field',
@@ -115,9 +115,9 @@ I18n.translations.en = {
             },
             interfed_source: {
                 tooltip:
-                    "Some applications available through SURFconext have a home federation different from SURFconext. Here you can select on 'home federation'.",
+                    "Some applications available through govConext have a home federation different from govConext. Here you can select on 'home federation'.",
                 name: 'Federation source',
-                surfconext: 'SURFconext',
+                surfconext: 'govConext',
                 edugain: 'eduGAIN',
                 entree: 'Entree',
             },
@@ -248,7 +248,7 @@ I18n.translations.en = {
             search: 'Search',
             search_hint: 'Search applications...',
             add_services_hint:
-                'Can\'t find the application you\'re looking for? Send your contact at that application an email that you would like to use the application through <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/55345153/Service+Provider+SP+aansluitproces" target="_blank" rel="noopener noreferrer">SSO using govconext</a>, so you can authenticate using your organisational account, and that that is both more secure and more efficient for all parties involved. And that it makes the application more attractive for other organisations, also outside of the Netherlands. Advise them to look into it and send an email to ondersteuning@govroam.nl requesting contact to discuss connecting the application.',
+                'Can\'t find the application you\'re looking for? Send your contact at that application an email that you would like to use the application through <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/pages/55345153/Service+Provider+SP+aansluitproces" target="_blank" rel="noopener noreferrer">SSO using govConext</a>, so you can authenticate using your organisational account, and that that is both more secure and more efficient for all parties involved. And that it makes the application more attractive for other organisations, also outside of the Netherlands. Advise them to look into it and send an email to ondersteuning@govroam.nl requesting contact to discuss connecting the application.',
         },
         settings: {
             title: 'Application settings',
@@ -267,7 +267,7 @@ I18n.translations.en = {
         support: 'Support pages',
         login: 'Login page',
         registration_info_html:
-            'This application provider is available in SURFconext through <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">eduGAIN</a>. The application provider is registered by the following federation: <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{url}}</a>.',
+            'This application provider is available in govConext through <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">eduGAIN</a>. The application provider is registered by the following federation: <a href="{{url}}" target="_blank" rel="noopener noreferrer">{{url}}</a>.',
         registration_policy: 'Registration policy',
         privacy_statement: 'Privacy statement',
         metadata_link: 'Metadata',
@@ -307,7 +307,7 @@ I18n.translations.en = {
         entityID: 'Entity ID',
         rpClientID: 'Client ID',
         wiki_info_html:
-            'Extra information is available for this applications in the SURFconext <a href="{{link}}" target="_blank" rel="noopener noreferrer">wiki</a>.',
+            'Extra information is available for this applications in the govConext <a href="{{link}}" target="_blank" rel="noopener noreferrer">wiki</a>.',
         no_description: 'The description of this application is not available.',
         description: 'Description',
         has_connection: 'Active connection',
@@ -339,19 +339,19 @@ I18n.translations.en = {
         },
         aansluitovereenkomst: 'Connection agreement',
         aansluitovereenkomstRefused:
-            '{{organisation}} has refused to sign the SURFconext connection agreement with SURF. Read more about this policy on the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">govroam wiki</a>.',
+            '{{organisation}} has refused to sign the govConext connection agreement with govroam. Read more about this policy on the <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">govroam wiki</a>.',
         vendorInfo: 'This application is offered by {{organisation}}.',
         privacyInformation: 'Privacy information',
         privacyInformationInfo: '{{organisation}} has not delivered any privacy information.',
         contractualBase: {
             na: 'No info on contractual basis available: for any questions, please contact <a href="mailto:ondersteuning@govroam.nl">ondersteuning@govroam.nl</a>.',
-            ao: '{{organisation}} has signed the SURFconext connection agreement.',
-            ix: 'Application offered by SURFconext member organisation.',
+            ao: '{{organisation}} has signed the govConext connection agreement.',
+            ix: 'Application offered by govConext member organisation.',
             'r&s+coco':
                 'eduGAIN application that has agreed to the Data Protection Code of Conduct and belongs to the Research & Scholarship entity category.',
             entree: 'Member of the Kennisnet Entree-federation.',
             clarin: 'Member of the Clarin research federation.',
-            none: '{{organisation}} refused to sign the SURFconext connection agreement.',
+            none: '{{organisation}} refused to sign the govConext connection agreement.',
             'edugain (community)':
                 'Application offered through the international research and education community via eduGAIN.',
         },
@@ -384,14 +384,14 @@ I18n.translations.en = {
         persistentMotivation: 'Primary identifier of the user',
         sources: {
             idp: 'Your IdP',
-            surf: 'SURFconext',
-            voot: 'SURFconext Teams',
-            invite: 'SURFconext Invite',
+            surf: 'govConext',
+            voot: 'govConext Teams',
+            invite: 'govConext Invite',
             eduid: 'eduID',
-            sab: 'SURF Autorisatie Beheer',
+            sab: 'govroam Autorisatie Beheer',
             ala: 'Your IdP',
             pseudo_email: 'Your IdP',
-            manage: 'SURFconext',
+            manage: 'govConext',
             sabrest: 'SAB',
         },
         sourceTooltip:
@@ -437,7 +437,7 @@ I18n.translations.en = {
         subtitle: 'The following organisations are connected to {{name}}.',
         subtitle_none: 'There are no organisations connected to {{name}}.',
         subtitle_single_tenant:
-            'When you want to know which institutes use {{name}} through govconext, please send an email with your question to ondersteuning@govroam.nl.',
+            'When you want to know which organisations use {{name}} through govConext, please send an email with your question to ondersteuning@govroam.nl.',
         institution: 'Organisation',
     },
     sirtfi_panel: {
@@ -457,7 +457,7 @@ I18n.translations.en = {
     privacy_panel: {
         title: 'Privacy Information',
         subtitle:
-            "SURF provides new connecting applications the opportunity to share information concerning AVG policies. If available, you'll find it below. For any missing info, you can contact the supplier.",
+            "govroam provides new connecting applications the opportunity to share information concerning AVG policies. If available, you'll find it below. For any missing info, you can contact the supplier.",
         subtitle2: 'The provider of the application {{name}} has supplied the following information (if any):',
         question: 'Question',
         answer: 'Answer',
@@ -472,7 +472,7 @@ I18n.translations.en = {
         noInformation: 'No info supplied by provider',
         dpaTypeEnum: {
             dpa_not_applicable: 'The application is not a processor according to GDPR',
-            dpa_in_surf_agreement: 'Agreements are dealt with through SURF',
+            dpa_in_surf_agreement: 'Agreements are dealt with through govroam',
             dpa_model_surf: 'We are open to signing the govroam model contract/we have signed the govroam model contract',
             dpa_supplied_by_service: "We have arranged the company's data processing agreement",
             other: 'Other',
@@ -499,7 +499,7 @@ I18n.translations.en = {
         save: 'Submit changes',
         request: 'Request change',
         loa_level: 'govSecureID Level of Assurance (LoA)',
-        defaultLoa: 'LoA 1: Password authentication through SURFconext at the users home IdP',
+        defaultLoa: 'LoA 1: Password authentication through govConext at the users home IdP',
         loa1_5: 'LoA 1.5 (see the wiki for more info)',
         loa2: 'LoA 2 (see the wiki for more info)',
         loa3: 'LoA 3 (see the wiki for more info)',
@@ -530,7 +530,7 @@ I18n.translations.en = {
         checklist: 'Finish this checklist before activating the connection:',
         processing_agreements:
             'Check whether your organisation needs a <a href="https://wiki.support.govroam.nl/wiki/spaces/govconext/overview" target="_blank" rel="noopener noreferrer">processing agreement</a> for this application, and if so, has signed one.',
-        comments_description: 'Comments will be sent to SURFconext.',
+        comments_description: 'Comments will be sent to govConext.',
         comments_placeholder: 'Enter comments here...',
         comments_title: 'Any additional comments?',
         automatic_connect: 'Activate connection immediately',
@@ -561,7 +561,7 @@ I18n.translations.en = {
         done_without_interaction_subtitle: 'You can make use of it now.', // TODO: check text
         forward_permission: {
             after: ' to {{app}}.',
-            before: 'SURF has permission to forward the ',
+            before: 'govroam has permission to forward the ',
         },
         info_connection_without_interaction:
             'This application provider allows organisations to connect immediately. There is no need to wait for this connection request to be processed, you can use the application right away!',
@@ -589,11 +589,11 @@ I18n.translations.en = {
         },
         read: 'Read the',
         single_tenant_service_warning:
-            'Requests for activating a single tenant applications take longer to process. SURF will contact you to discuss the activation process after it has received your request.',
+            'Requests for activating a single tenant applications take longer to process. govroam will contact you to discuss the activation process after it has received your request.',
         terms_title: 'By requesting an activation you accept these terms',
         wiki: 'wiki for this application',
         aansluitovereenkomst_accept:
-            'I agree with connecting an application which has not signed the govconext connection agreement.',
+            'I agree with connecting an application which has not signed the govConext connection agreement.',
         not_published_in_edugain_idp: 'eduGAIN application',
         not_published_in_edugain_idp_info:
             "The application {{name}} can not be connected because your organisation is not published in eduGAIN. To publish your organisation in eduGAIN, please tick 'Published in eduGAIN' under 'My Institute' and create a change request.",
@@ -747,15 +747,15 @@ I18n.translations.en = {
         role: 'Role',
         users: 'User(s)',
         settings: 'Settings',
-        settings_edit: 'Settings for my own institute',
+        settings_edit: 'Settings for my own organisation',
         settings_text:
-            "This section contains several settings of your institute and the application provider(s) provided to SURFconext by your institute. These settings are used in SURFconext, for instance in the Where Are You From page. If you would like to change something, please press 'Create change request'.",
+            "This section contains several settings of your organisation and the application provider(s) provided to govConext by your organisation. These settings are used in govConext, for instance in the Where Are You From page. If you would like to change something, please press 'Create change request'.",
         settings_text_viewer:
-            'This section contains several settings of your institute and the application provider(s) provided to SURFconext by your institute. These settings are used in SURFconext, for instance in the Where Are You From page.',
-        SURFconextverantwoordelijke: 'SURFconext owner',
-        SURFconextbeheerder: 'SURFconext maintainer',
+            'This section contains several settings of your organisation and the application provider(s) provided to govConext by your organisation. These settings are used in govConext, for instance in the Where Are You From page.',
+        SURFconextverantwoordelijke: 'govConext owner',
+        SURFconextbeheerder: 'govConext maintainer',
         'Dashboard supergebruiker': 'Dashboard Super User',
-        services_title: 'Applications provided by your institute:',
+        services_title: 'Applications provided by your organisation:',
         services_title_none: 'None',
         service_name: 'Application name',
         license_contact_html:
@@ -864,8 +864,8 @@ I18n.translations.en = {
                 title: 'Administrative:<br>',
                 display: 'Administrative',
                 tooltip:
-                    "The administrative contact person of the IdP. This tends to be the person filling the role of 'govconext-verantwoordelijke'<br><br>",
-                alttooltip: "suggestion: person with the role 'govconext-verantwoordelijke'",
+                    "The administrative contact person of the IdP. This tends to be the person filling the role of 'govConext-verantwoordelijke'<br><br>",
+                alttooltip: "suggestion: person with the role 'govConext-verantwoordelijke'",
             },
             other: {
                 title: 'Other:<br>',
@@ -890,7 +890,7 @@ I18n.translations.en = {
         edit_message: 'You are able to edit the following fields.',
         save: 'Create change request',
         change_request_created:
-            'Change request sent to the govconext-team. The ticket number of the change request is {{jiraKey}}',
+            'Change request sent to the govConext-team. The ticket number of the change request is {{jiraKey}}',
         no_change_request_created: 'No change request is created as you did not change anything.',
         change_request_failed: 'Failed to create your change request.',
         comments: 'Comments',
@@ -902,7 +902,7 @@ I18n.translations.en = {
         flash_created: 'created',
         flash_deleted: 'deleted',
         flash_first:
-            'Authorization policies are not yet applied for this application. Before policies for this application will be applied, the SURFconext Team must manually perform a configuration change. A notification has been sent to the SURFconext Team. They will get in touch with you.',
+            'Authorization policies are not yet applied for this application. Before policies for this application will be applied, the govConext Team must manually perform a configuration change. A notification has been sent to the govConext Team. They will get in touch with you.',
         flash_updated: 'updated',
         new_policy: 'New authorization policy',
         no_policies: 'There are no policies for this application.',
@@ -1122,7 +1122,7 @@ I18n.translations.en = {
     profile: {
         title: 'Profile',
         sub_title:
-            'The following profile data has been provided by your home organisation. This data as well as your group membership data (e.g.SURFconext Teams) will be stored in SURFconext and shared with applications accessed via SURFconext.',
+            'The following profile data has been provided by your home organisation. This data as well as your group membership data (e.g.govConext Teams) will be stored in govConext and shared with applications accessed via govConext.',
         my_attributes: 'My attributes',
         attribute: 'Attribute',
         value: 'Value',
@@ -1132,11 +1132,11 @@ I18n.translations.en = {
         role_description: 'Description',
         roles: {
             ROLE_DASHBOARD_ADMIN: {
-                name: 'SURFconext owner',
+                name: 'govConext owner',
                 description: 'You are authorized on behalf of your organisation to manage the application connections',
             },
             ROLE_DASHBOARD_VIEWER: {
-                name: 'SURFconext maintainer',
+                name: 'govConext maintainer',
                 description:
                     'You are authorized on behalf of your organisation to view the information about the applications',
             },
@@ -1234,15 +1234,15 @@ I18n.translations.en = {
             },
             'Shib-userStatus': {
                 name: 'Userstatus',
-                description: 'Status of this user in govconext',
+                description: 'Status of this user in govConext',
             },
             'Shib-accountstatus': {
                 name: 'Accountstatus',
-                description: 'Status of this account in govconext',
+                description: 'Status of this account in govConext',
             },
             'name-id': {
                 name: 'Identifier',
-                description: 'Status of this account in govconext',
+                description: 'Status of this account in govConext',
             },
             'Shib-voName': {
                 name: 'Virtual Organisation Name',
@@ -1250,11 +1250,11 @@ I18n.translations.en = {
             },
             'Shib-user': {
                 name: 'Identifier',
-                description: 'Status of this account in govconext',
+                description: 'Status of this account in govConext',
             },
             'is-member-of': {
                 name: 'Membership',
-                description: 'Membership of Virtual Organizations and govconext.',
+                description: 'Membership of Virtual Organizations and govConext.',
             },
             'Shib-surfEckid': {
                 name: 'SURF EDU-K',
@@ -1262,7 +1262,7 @@ I18n.translations.en = {
             },
             'Shib-govconext-autorisaties': {
                 name: 'Authorizations',
-                description: 'The authorizations from govconext.',
+                description: 'The authorizations from govConext.',
             },
         },
     },
