@@ -30,7 +30,7 @@ public class IdpController extends BaseController {
 
     private static final Logger LOG = LoggerFactory.getLogger(IdpController.class);
 
-    public static final List<String> INTERESTING_ROLES = ImmutableList.of("SURFconextbeheerder", "SURFconextverantwoordelijke");
+    public static final List<String> INTERESTING_ROLES = ImmutableList.of("govconextbeheerder", "govconextverantwoordelijke");
 
     @Autowired
     private Sab sabClient;

@@ -46,7 +46,7 @@ public class SabRestTest {
     public void getRoles() throws IOException {
         String sabResponse = IOUtils.toString(new ClassPathResource("sab-json/profile.json").getInputStream(), Charset.defaultCharset());
         String guid = UUID.randomUUID().toString();
-        String role = "SURFconextverantwoordelijke";
+        String role = "govconextverantwoordelijke";
 
         stubFor(get(urlPathEqualTo("/api/profile"))
                 .withQueryParam("guid", new EqualToPattern(guid))
@@ -61,7 +61,7 @@ public class SabRestTest {
     public void getEmptyRoles() throws IOException {
         String sabResponse = IOUtils.toString(new ClassPathResource("sab-json/empty-roles.json").getInputStream(), Charset.defaultCharset());
         String guid = UUID.randomUUID().toString();
-        String role = "SURFconextverantwoordelijke";
+        String role = "govconextverantwoordelijke";
 
         stubFor(get(urlPathEqualTo("/api/profile"))
                 .withQueryParam("guid", new EqualToPattern(guid))

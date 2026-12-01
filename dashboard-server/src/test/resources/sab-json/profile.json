@@ -19,11 +19,11 @@
         },
         {
           "short": "CONVER",
-          "role": "SURFconextverantwoordelijke"
+          "role": "govconextverantwoordelijke"
         },
         {
           "short": "CONBEH",
-          "role": "SURFconextbeheerder"
+          "role": "govconextbeheerder"
         },
         {
           "short": "SUPRO",
@@ -60,7 +60,7 @@
         },
         {
           "short": "CONVER",
-          "role": "SURFconextverantwoordelijke"
+          "role": "govconextverantwoordelijke"
         },
         {
           "short": "DNS",
@@ -108,7 +108,7 @@
         },
         {
           "short": "CONBEH",
-          "role": "SURFconextbeheerder"
+          "role": "govconextbeheerder"
         }
       ]
     },
@@ -137,11 +137,11 @@
         },
         {
           "short": "CONBEH",
-          "role": "SURFconextbeheerder"
+          "role": "govconextbeheerder"
         },
         {
           "short": "CONVER",
-          "role": "SURFconextverantwoordelijke"
+          "role": "govconextverantwoordelijke"
         }
       ]
     },
@@ -174,7 +174,7 @@
         },
         {
           "short": "CONVER",
-          "role": "SURFconextverantwoordelijke"
+          "role": "govconextverantwoordelijke"
         }
       ]
     },
@@ -195,11 +195,11 @@
         },
         {
           "short": "CONVER",
-          "role": "SURFconextverantwoordelijke"
+          "role": "govconextverantwoordelijke"
         },
         {
           "short": "CONBEH",
-          "role": "SURFconextbeheerder"
+          "role": "govconextbeheerder"
         },
         {
           "short": "TPM-MAIL",
@@ -268,7 +268,7 @@
       "authorisations": [
         {
           "short": "CONVER",
-          "role": "SURFconextverantwoordelijke"
+          "role": "govconextverantwoordelijke"
         },
         {
           "short": "OB",

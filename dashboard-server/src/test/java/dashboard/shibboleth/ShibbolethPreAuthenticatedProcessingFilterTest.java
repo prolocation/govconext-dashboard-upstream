@@ -41,8 +41,8 @@ public class ShibbolethPreAuthenticatedProcessingFilterTest {
 
     @Before
     public void before() {
-        subject.setAdminSurfConextIdpRole("SURFconextverantwoordelijke");
-        subject.setViewerSurfConextIdpRole("SURFconextbeheerder");
+        subject.setAdminSurfConextIdpRole("govconextverantwoordelijke");
+        subject.setViewerSurfConextIdpRole("govconextbeheerder");
 
         subject.setDashboardAdmin("dashboard.admin");
         subject.setDashboardSuperUser(Arrays.asList("dashboard.super.user"));
@@ -128,10 +128,10 @@ public class ShibbolethPreAuthenticatedProcessingFilterTest {
     @Test
     public void shouldAddSabEntitlements() {
         doAssertSabEntitlement(ROLE_DASHBOARD_ADMIN, Map.of(Shib_SURFautorisaties,
-                List.of("urn:mace:surfnet.nl:surfnet.nl:gab:role:SURFconextverantwoordelijke",
+                List.of("urn:mace:surfnet.nl:surfnet.nl:gab:role:govconextverantwoordelijke",
                         "urn:mace:surfnet.nl:surfnet.nl:gab:organizationGUID:" + INSTITUTION_ID)));
         doAssertSabEntitlement(ROLE_DASHBOARD_VIEWER, Map.of(Shib_SURFautorisaties,
-                List.of("urn:mace:surfnet.nl:surfnet.nl:gab:role:SURFconextbeheerder",
+                List.of("urn:mace:surfnet.nl:surfnet.nl:gab:role:govconextbeheerder",
                         "urn:mace:surfnet.nl:surfnet.nl:gab:organizationGUID:" + INSTITUTION_ID)));
         doAssertSabEntitlement(ROLE_DASHBOARD_MEMBER, Map.of());
 
@@ -142,7 +142,7 @@ public class ShibbolethPreAuthenticatedProcessingFilterTest {
 
 
         doAssertSabEntitlement(ROLE_DASHBOARD_MEMBER, Map.of(Shib_SURFautorisaties,
-                List.of("urn:mace:surfnet.nl:surfnet.nl:gab:role:SURFconextbeheerder",
+                List.of("urn:mace:surfnet.nl:surfnet.nl:gab:role:govconextbeheerder",
                         "urn:mace:surfnet.nl:surfnet.nl:gab:organizationGUID:nope")));
     }
 
